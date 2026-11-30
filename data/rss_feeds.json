@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-29T21:42:25.176261+00:00",
+  "last_updated": "2026-11-30T03:22:24.712620+00:00",
   "total_entries": 70,
-  "new_entries": 1,
+  "new_entries": 12,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -192,18 +192,6 @@
       "is_new": false
     },
     {
-      "id": "84cfd1b9e3c30cf62e780a6d520ecbee",
-      "title": "Even the best AI agents struggle with everyday life",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "description": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new prob",
-      "published": "Tue, 24 Nov 2026 21:33:29 +0000",
-      "source_id": "techcrunch-ai",
-      "source_name": "TechCrunch AI",
-      "source_icon": "📰",
-      "category": "news",
-      "is_new": false
-    },
-    {
       "id": "4c9ff179b519e288765f4f0fecb79317",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -226,6 +214,18 @@
       "source_icon": "📰",
       "category": "news",
       "is_new": false
+    },
+    {
+      "id": "944f2102adf25367350da86e8ccd12d2",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "published": "Sun, 29 Nov 2026 21:54:57 +0000",
+      "source_id": "techcrunch-ai",
+      "source_name": "TechCrunch AI",
+      "source_icon": "📰",
+      "category": "news",
+      "is_new": true
     },
     {
       "id": "865ce55018452739f4ac3014a627c3e3",
@@ -286,6 +286,18 @@
       "source_icon": "📰",
       "category": "news",
       "is_new": false
+    },
+    {
+      "id": "36ef7cd8486ec25f76072fd0d5cf3e50",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i",
+      "published": "2026-11-29T16:43:48-05:00",
+      "source_id": "theverge-ai",
+      "source_name": "The Verge AI",
+      "source_icon": "📰",
+      "category": "news",
+      "is_new": true
     },
     {
       "id": "50685265",
@@ -466,6 +478,58 @@
       "is_new": false
     },
     {
+      "id": "8a93836572041a5f68d06d715c1bf9aa",
+      "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+      "url": "https://huggingface.co/papers/2611.35700",
+      "description": "Jointly performing motion deblurring and image signal processing on RAW measurements is challenging. Progress is limited by insufficient scene, motion, and camera diversity in paired datasets, while e",
+      "published": "2026-11-25T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
+      "is_new": true
+    },
+    {
+      "id": "56bc6f2c6bf145546195566c5a35e95c",
+      "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+      "url": "https://huggingface.co/papers/2611.35430",
+      "description": "Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing edi",
+      "published": "2026-11-25T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
+      "id": "1089180db01dca062c2e37a82b4cfa9d",
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "url": "https://huggingface.co/papers/2611.35375",
+      "description": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this ",
+      "published": "2026-11-25T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
+      "id": "707ac14aeb159da9d7f7e814aac91fea",
+      "title": "Endogenous and Exogenous Memory for World Action Models",
+      "url": "https://huggingface.co/papers/2611.35690",
+      "description": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing met",
+      "published": "2026-11-25T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 3,
+      "is_new": true
+    },
+    {
       "id": "50645376",
       "title": "Show HN: Dualayer Hierarchy Standard (DHS) – Zero-FHS Layout for Musl and Glibc",
       "url": "https://news.ycombinator.com/item?id=50645376",
@@ -580,84 +644,6 @@
       "is_new": false
     },
     {
-      "id": "61e36ef06bd92802fa206725edd880d5",
-      "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
-      "url": "https://huggingface.co/papers/2611.34719",
-      "description": "Generalization to unseen image generators has driven efforts to adapt pretrained visual representations for detection. Yet recent findings show that vision foundation models already encode transferabl",
-      "published": "2026-11-24T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 2,
-      "is_new": false
-    },
-    {
-      "id": "b4d49eb2648a0576756a8890ac4e5696",
-      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-      "url": "https://huggingface.co/papers/2611.34232",
-      "description": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, ",
-      "published": "2026-11-24T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 116,
-      "is_new": false
-    },
-    {
-      "id": "1028fb6362e348f17d8071a6e867b8f7",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "url": "https://huggingface.co/papers/2611.34852",
-      "description": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but l",
-      "published": "2026-11-24T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 28,
-      "is_new": false
-    },
-    {
-      "id": "7cdb0d9d8f5510219a896df6d516ca58",
-      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-      "url": "https://huggingface.co/papers/2611.34290",
-      "description": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflow",
-      "published": "2026-11-24T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 29,
-      "is_new": false
-    },
-    {
-      "id": "5abc2aea65103800a03547821ab46377",
-      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-      "url": "https://huggingface.co/papers/2611.34813",
-      "description": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? T",
-      "published": "2026-11-24T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 71,
-      "is_new": false
-    },
-    {
-      "id": "799a57b4f1eb9ddeffd433f17cac98f6",
-      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-      "url": "https://huggingface.co/papers/2611.34693",
-      "description": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action u",
-      "published": "2026-11-24T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 24,
-      "is_new": false
-    },
-    {
       "id": "50631026",
       "title": "Show HN: Reverse-Specify Anything",
       "url": "https://github.com/lyriks-io/lyriks-community",
@@ -677,18 +663,6 @@
       "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
       "description": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders hel",
       "published": "2026-11-24T15:52:19-05:00",
-      "source_id": "theverge-ai",
-      "source_name": "The Verge AI",
-      "source_icon": "📰",
-      "category": "news",
-      "is_new": false
-    },
-    {
-      "id": "8c13239162a0ffadaadadb625401f05a",
-      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "description": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questio",
-      "published": "2026-11-24T13:38:16-05:00",
       "source_id": "theverge-ai",
       "source_name": "The Verge AI",
       "source_icon": "📰",
@@ -750,30 +724,56 @@
       "is_new": false
     },
     {
-      "id": "268a0b8ce7af2643f8651d5c3c63d9a6",
-      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-      "url": "https://huggingface.co/papers/2611.32238",
-      "description": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the mome",
+      "id": "d952a678b84ab1bcc49e450c0124b9a2",
+      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "url": "https://huggingface.co/papers/2611.32172",
+      "description": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLo",
       "published": "2026-11-23T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 8,
-      "is_new": false
+      "likes": 7,
+      "is_new": true
     },
     {
-      "id": "530d47ea50dd2636e0fb682edb6641b7",
-      "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
-      "url": "https://huggingface.co/papers/2611.32993",
-      "description": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models oft",
+      "id": "479b4d6f935301ee0fcd0c5a146b55f5",
+      "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "url": "https://huggingface.co/papers/2611.32016",
+      "description": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs",
       "published": "2026-11-23T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
       "likes": 5,
-      "is_new": false
+      "is_new": true
+    },
+    {
+      "id": "b783b788469eba38972ac7680c1c4297",
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "url": "https://huggingface.co/papers/2611.29912",
+      "description": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or im",
+      "published": "2026-11-23T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 10,
+      "is_new": true
+    },
+    {
+      "id": "1a7961a6e6caf536f76b67a975d9f7d0",
+      "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+      "url": "https://huggingface.co/papers/2611.31740",
+      "description": "World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it ",
+      "published": "2026-11-23T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
     },
     {
       "id": "50614327",
@@ -909,19 +909,6 @@
       "is_new": false
     },
     {
-      "id": "1bb823aeaa32b0361e7c583371a24ee0",
-      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-      "url": "https://huggingface.co/papers/2611.30483",
-      "description": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what ",
-      "published": "2026-11-22T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 6,
-      "is_new": false
-    },
-    {
       "id": "770f7fa0fca6a5f4d39788c302492d68",
       "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
       "url": "https://huggingface.co/papers/2611.28849",
@@ -946,6 +933,19 @@
       "category": "research",
       "likes": 3,
       "is_new": false
+    },
+    {
+      "id": "ed896e47c702f45cc19cf580c24f7856",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "url": "https://huggingface.co/papers/2611.24578",
+      "description": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound ",
+      "published": "2026-11-17T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 10,
+      "is_new": true
     }
   ],
   "by_category": {
@@ -1095,18 +1095,6 @@
         "is_new": false
       },
       {
-        "id": "84cfd1b9e3c30cf62e780a6d520ecbee",
-        "title": "Even the best AI agents struggle with everyday life",
-        "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-        "description": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new prob",
-        "published": "Tue, 24 Nov 2026 21:33:29 +0000",
-        "source_id": "techcrunch-ai",
-        "source_name": "TechCrunch AI",
-        "source_icon": "📰",
-        "category": "news",
-        "is_new": false
-      },
-      {
         "id": "4c9ff179b519e288765f4f0fecb79317",
         "title": "Nvidia hits pause on chip shipments to Southeast Asia",
         "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -1129,6 +1117,18 @@
         "source_icon": "📰",
         "category": "news",
         "is_new": false
+      },
+      {
+        "id": "944f2102adf25367350da86e8ccd12d2",
+        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+        "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "published": "Sun, 29 Nov 2026 21:54:57 +0000",
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": true
       },
       {
         "id": "865ce55018452739f4ac3014a627c3e3",
@@ -1189,6 +1189,18 @@
         "source_icon": "📰",
         "category": "news",
         "is_new": false
+      },
+      {
+        "id": "36ef7cd8486ec25f76072fd0d5cf3e50",
+        "title": "Jensen Huang scheduled to testify before Congress this week",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i",
+        "published": "2026-11-29T16:43:48-05:00",
+        "source_id": "theverge-ai",
+        "source_name": "The Verge AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": true
       },
       {
         "id": "50685265",
@@ -1313,23 +1325,61 @@
         "points": 2,
         "comments": 0,
         "is_new": false
-      },
-      {
-        "id": "50658013",
-        "title": "Show HN: Grind, my OpenDocument native office suite built in Rust",
-        "url": "https://github.com/fwilhe2/grind",
-        "description": "",
-        "published": "2026-11-26T18:20:41Z",
-        "source_id": "hn-ai",
-        "source_name": "Hacker News AI",
-        "source_icon": "🟧",
-        "category": "news",
-        "points": 5,
-        "comments": 2,
-        "is_new": false
       }
     ],
     "research": [
+      {
+        "id": "8a93836572041a5f68d06d715c1bf9aa",
+        "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+        "url": "https://huggingface.co/papers/2611.35700",
+        "description": "Jointly performing motion deblurring and image signal processing on RAW measurements is challenging. Progress is limited by insufficient scene, motion, and camera diversity in paired datasets, while e",
+        "published": "2026-11-25T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 0,
+        "is_new": true
+      },
+      {
+        "id": "56bc6f2c6bf145546195566c5a35e95c",
+        "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+        "url": "https://huggingface.co/papers/2611.35430",
+        "description": "Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing edi",
+        "published": "2026-11-25T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 1,
+        "is_new": true
+      },
+      {
+        "id": "1089180db01dca062c2e37a82b4cfa9d",
+        "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+        "url": "https://huggingface.co/papers/2611.35375",
+        "description": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this ",
+        "published": "2026-11-25T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 1,
+        "is_new": true
+      },
+      {
+        "id": "707ac14aeb159da9d7f7e814aac91fea",
+        "title": "Endogenous and Exogenous Memory for World Action Models",
+        "url": "https://huggingface.co/papers/2611.35690",
+        "description": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing met",
+        "published": "2026-11-25T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 3,
+        "is_new": true
+      },
       {
         "id": "a93ce1ef3743d38194b8db2378cb791d",
         "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
@@ -1357,108 +1407,56 @@
         "is_new": false
       },
       {
-        "id": "61e36ef06bd92802fa206725edd880d5",
-        "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
-        "url": "https://huggingface.co/papers/2611.34719",
-        "description": "Generalization to unseen image generators has driven efforts to adapt pretrained visual representations for detection. Yet recent findings show that vision foundation models already encode transferabl",
-        "published": "2026-11-24T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 2,
-        "is_new": false
-      },
-      {
-        "id": "b4d49eb2648a0576756a8890ac4e5696",
-        "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-        "url": "https://huggingface.co/papers/2611.34232",
-        "description": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, ",
-        "published": "2026-11-24T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 116,
-        "is_new": false
-      },
-      {
-        "id": "1028fb6362e348f17d8071a6e867b8f7",
-        "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-        "url": "https://huggingface.co/papers/2611.34852",
-        "description": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but l",
-        "published": "2026-11-24T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 28,
-        "is_new": false
-      },
-      {
-        "id": "7cdb0d9d8f5510219a896df6d516ca58",
-        "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-        "url": "https://huggingface.co/papers/2611.34290",
-        "description": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflow",
-        "published": "2026-11-24T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 29,
-        "is_new": false
-      },
-      {
-        "id": "5abc2aea65103800a03547821ab46377",
-        "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-        "url": "https://huggingface.co/papers/2611.34813",
-        "description": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? T",
-        "published": "2026-11-24T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 71,
-        "is_new": false
-      },
-      {
-        "id": "799a57b4f1eb9ddeffd433f17cac98f6",
-        "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-        "url": "https://huggingface.co/papers/2611.34693",
-        "description": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action u",
-        "published": "2026-11-24T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 24,
-        "is_new": false
-      },
-      {
-        "id": "268a0b8ce7af2643f8651d5c3c63d9a6",
-        "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-        "url": "https://huggingface.co/papers/2611.32238",
-        "description": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the mome",
+        "id": "d952a678b84ab1bcc49e450c0124b9a2",
+        "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+        "url": "https://huggingface.co/papers/2611.32172",
+        "description": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLo",
         "published": "2026-11-23T19:00:00.000Z",
         "source_id": "hf-papers",
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 8,
-        "is_new": false
+        "likes": 7,
+        "is_new": true
       },
       {
-        "id": "530d47ea50dd2636e0fb682edb6641b7",
-        "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
-        "url": "https://huggingface.co/papers/2611.32993",
-        "description": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models oft",
+        "id": "479b4d6f935301ee0fcd0c5a146b55f5",
+        "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+        "url": "https://huggingface.co/papers/2611.32016",
+        "description": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs",
         "published": "2026-11-23T19:00:00.000Z",
         "source_id": "hf-papers",
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
         "likes": 5,
-        "is_new": false
+        "is_new": true
+      },
+      {
+        "id": "b783b788469eba38972ac7680c1c4297",
+        "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+        "url": "https://huggingface.co/papers/2611.29912",
+        "description": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or im",
+        "published": "2026-11-23T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 10,
+        "is_new": true
+      },
+      {
+        "id": "1a7961a6e6caf536f76b67a975d9f7d0",
+        "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+        "url": "https://huggingface.co/papers/2611.31740",
+        "description": "World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it ",
+        "published": "2026-11-23T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 1,
+        "is_new": true
       },
       {
         "id": "9bbd1d2641b302706792d03abe38ef55",
@@ -1552,19 +1550,6 @@
         "is_new": false
       },
       {
-        "id": "1bb823aeaa32b0361e7c583371a24ee0",
-        "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-        "url": "https://huggingface.co/papers/2611.30483",
-        "description": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what ",
-        "published": "2026-11-22T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 6,
-        "is_new": false
-      },
-      {
         "id": "770f7fa0fca6a5f4d39788c302492d68",
         "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
         "url": "https://huggingface.co/papers/2611.28849",
@@ -1589,6 +1574,19 @@
         "category": "research",
         "likes": 3,
         "is_new": false
+      },
+      {
+        "id": "ed896e47c702f45cc19cf580c24f7856",
+        "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+        "url": "https://huggingface.co/papers/2611.24578",
+        "description": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound ",
+        "published": "2026-11-17T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 10,
+        "is_new": true
       }
     ]
   }
