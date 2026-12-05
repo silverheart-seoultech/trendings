@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04T22:27:52.482737+00:00",
+  "last_updated": "2026-12-05T04:16:01.224572+00:00",
   "total_entries": 110,
-  "new_entries": 6,
+  "new_entries": 9,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -65,30 +65,6 @@
       "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
       "published": "Wed, 02 Dec 2026 19:29:16 +0000",
-      "source_id": "techcrunch-ai",
-      "source_name": "TechCrunch AI",
-      "source_icon": "📰",
-      "category": "news",
-      "is_new": false
-    },
-    {
-      "id": "8feca21a5b516f4c353848387f939152",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "description": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "published": "Wed, 02 Dec 2026 17:02:00 +0000",
-      "source_id": "techcrunch-ai",
-      "source_name": "TechCrunch AI",
-      "source_icon": "📰",
-      "category": "news",
-      "is_new": false
-    },
-    {
-      "id": "95747d090bc62769160b9bb1f6ee970b",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "description": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "published": "Wed, 02 Dec 2026 16:55:23 +0000",
       "source_id": "techcrunch-ai",
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
@@ -214,6 +190,30 @@
       "source_icon": "📰",
       "category": "news",
       "is_new": false
+    },
+    {
+      "id": "6fe36d49105836a696582e5434706019",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "source_id": "techcrunch-ai",
+      "source_name": "TechCrunch AI",
+      "source_icon": "📰",
+      "category": "news",
+      "is_new": true
+    },
+    {
+      "id": "17f3daa48d3c0884f027ea3635e75237",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "source_id": "techcrunch-ai",
+      "source_name": "TechCrunch AI",
+      "source_icon": "📰",
+      "category": "news",
+      "is_new": true
     },
     {
       "id": "dd2258af7ac2a578bd78104f8833f26d",
@@ -849,8 +849,8 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 827,
-      "comments": 434,
+      "points": 844,
+      "comments": 462,
       "is_new": false
     },
     {
@@ -914,6 +914,19 @@
       "source_icon": "📰",
       "category": "news",
       "is_new": false
+    },
+    {
+      "id": "309469a0f3283f2f3ca7e635ba60bbc1",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "url": "https://huggingface.co/papers/2612.04936",
+      "description": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exp",
+      "published": "2026-12-02T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
+      "is_new": true
     },
     {
       "id": "58b7554e892a3edfbc4c346a4cf4d079",
@@ -990,7 +1003,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 9,
+      "likes": 10,
       "is_new": false
     },
     {
@@ -1016,7 +1029,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 9,
+      "likes": 11,
       "is_new": false
     },
     {
@@ -1139,7 +1152,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 7,
+      "likes": 8,
       "is_new": false
     },
     {
@@ -1160,19 +1173,6 @@
       "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
       "url": "https://huggingface.co/papers/2612.04567",
       "description": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the ",
-      "published": "2026-12-01T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 0,
-      "is_new": false
-    },
-    {
-      "id": "21b8c917101a2eb4741b5455d32a51ee",
-      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
-      "url": "https://huggingface.co/papers/2612.04520",
-      "description": "Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-B",
       "published": "2026-12-01T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
@@ -1320,30 +1320,6 @@
         "is_new": false
       },
       {
-        "id": "8feca21a5b516f4c353848387f939152",
-        "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-        "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-        "description": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-        "published": "Wed, 02 Dec 2026 17:02:00 +0000",
-        "source_id": "techcrunch-ai",
-        "source_name": "TechCrunch AI",
-        "source_icon": "📰",
-        "category": "news",
-        "is_new": false
-      },
-      {
-        "id": "95747d090bc62769160b9bb1f6ee970b",
-        "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-        "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-        "description": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-        "published": "Wed, 02 Dec 2026 16:55:23 +0000",
-        "source_id": "techcrunch-ai",
-        "source_name": "TechCrunch AI",
-        "source_icon": "📰",
-        "category": "news",
-        "is_new": false
-      },
-      {
         "id": "2304f4169379b04939aaed9889c5ec4e",
         "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
         "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
@@ -1462,6 +1438,30 @@
         "source_icon": "📰",
         "category": "news",
         "is_new": false
+      },
+      {
+        "id": "6fe36d49105836a696582e5434706019",
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": true
+      },
+      {
+        "id": "17f3daa48d3c0884f027ea3635e75237",
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": true
       },
       {
         "id": "dd2258af7ac2a578bd78104f8833f26d",
@@ -1617,8 +1617,8 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 827,
-        "comments": 434,
+        "points": 844,
+        "comments": 462,
         "is_new": false
       },
       {
