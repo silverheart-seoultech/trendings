@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T06:53:01.449513+00:00",
+  "last_updated": "2026-12-06T13:20:59.583611+00:00",
   "total_entries": 70,
   "new_entries": 4,
   "sources": [
@@ -165,7 +165,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3a1adfac57c7ca0c401fa9b3de522b33",
@@ -311,7 +311,7 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e4bb45878045e24af52356a48eaee9bf",
@@ -419,8 +419,8 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 872,
-      "comments": 484,
+      "points": 873,
+      "comments": 487,
       "is_new": false
     },
     {
@@ -433,20 +433,6 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": false
-    },
-    {
-      "id": "50747466",
-      "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
-      "url": "https://depthfield.photo/",
-      "description": "",
-      "published": "2026-12-03T15:43:07Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 2,
-      "comments": 0,
       "is_new": false
     },
     {
@@ -563,7 +549,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 13,
+      "likes": 14,
       "is_new": false
     },
     {
@@ -578,20 +564,6 @@
       "category": "research",
       "likes": 7,
       "is_new": false
-    },
-    {
-      "id": "50733471",
-      "title": "Ask HN: What are some of your favorite AI unlocks?",
-      "url": "https://news.ycombinator.com/item?id=50733471",
-      "description": "",
-      "published": "2026-12-02T18:35:02Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 2,
-      "comments": 2,
-      "is_new": true
     },
     {
       "id": "50732905",
@@ -648,20 +620,6 @@
       "points": 2,
       "comments": 1,
       "is_new": false
-    },
-    {
-      "id": "50722072",
-      "title": "Show HN: Dial AI Coding Agent",
-      "url": "https://dial.rootatlas.dev/",
-      "description": "",
-      "published": "2026-12-01T22:38:36Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 4,
-      "comments": 0,
-      "is_new": true
     },
     {
       "id": "50720964",
@@ -842,20 +800,6 @@
       "is_new": false
     },
     {
-      "id": "50704614",
-      "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
-      "url": "https://github.com/vicotrbb/cubebot",
-      "description": "",
-      "published": "2026-11-30T19:19:16Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 3,
-      "comments": 0,
-      "is_new": false
-    },
-    {
       "id": "ec44cae850d7d7b4312c8ab3edcb9977",
       "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
       "url": "https://huggingface.co/papers/2612.02599",
@@ -896,6 +840,48 @@
       "is_new": false
     },
     {
+      "id": "50701847",
+      "title": "Show HN: Fronset – The cheapest LLM that's good enough for a pipeline step",
+      "url": "https://news.ycombinator.com/item?id=50701847",
+      "description": "",
+      "published": "2026-11-30T16:22:52Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 1,
+      "comments": 0,
+      "is_new": true
+    },
+    {
+      "id": "50700891",
+      "title": "Show HN: PocketRL – Train a 7B LLM with RL on one RTX 5090 for $4.71",
+      "url": "https://github.com/dualverse-ai/pocketrl",
+      "description": "",
+      "published": "2026-11-30T15:18:07Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 1,
+      "comments": 0,
+      "is_new": true
+    },
+    {
+      "id": "50700425",
+      "title": "Show HN: I built a shared drive that runs web apps",
+      "url": "https://www.usefolio.ai",
+      "description": "",
+      "published": "2026-11-30T14:38:30Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 2,
+      "comments": 0,
+      "is_new": true
+    },
+    {
       "id": "8be6b614601e2f19aa881edbebed0703",
       "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
       "url": "https://huggingface.co/papers/2612.02295",
@@ -907,6 +893,20 @@
       "category": "research",
       "likes": 2,
       "is_new": false
+    },
+    {
+      "id": "50685265",
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "url": "https://calyban.com/",
+      "description": "",
+      "published": "2026-11-29T05:27:07Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 2,
+      "comments": 3,
+      "is_new": true
     },
     {
       "id": "0d48551281dbb6d0f3d6f19c8a667908",
@@ -1068,7 +1068,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "3a1adfac57c7ca0c401fa9b3de522b33",
@@ -1214,7 +1214,7 @@
         "source_name": "The Verge AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "e4bb45878045e24af52356a48eaee9bf",
@@ -1428,7 +1428,7 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 13,
+        "likes": 14,
         "is_new": false
       },
       {
