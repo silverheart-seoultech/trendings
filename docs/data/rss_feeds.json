@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-06T21:48:25.069188+00:00",
+  "last_updated": "2026-12-07T03:23:57.276895+00:00",
   "total_entries": 70,
-  "new_entries": 5,
+  "new_entries": 13,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -297,8 +297,8 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 3,
-      "comments": 1,
+      "points": 5,
+      "comments": 2,
       "is_new": true
     },
     {
@@ -311,7 +311,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 5,
+      "points": 8,
       "comments": 0,
       "is_new": true
     },
@@ -459,9 +459,22 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 875,
+      "points": 878,
       "comments": 494,
       "is_new": false
+    },
+    {
+      "id": "a4a9378b9b0efd7451a7e6a1c8ef7930",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "description": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is gov",
+      "published": "2026-12-03T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 6,
+      "is_new": true
     },
     {
       "id": "309469a0f3283f2f3ca7e635ba60bbc1",
@@ -473,7 +486,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 3,
+      "likes": 4,
       "is_new": false
     },
     {
@@ -526,71 +539,6 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 6,
-      "is_new": false
-    },
-    {
-      "id": "c48900984c6926bc6881c10f9a48896e",
-      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-      "url": "https://huggingface.co/papers/2612.05100",
-      "description": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing a",
-      "published": "2026-12-02T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 2,
-      "is_new": false
-    },
-    {
-      "id": "0534d7c9b56c0345c2e54a89b2f5199c",
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "url": "https://huggingface.co/papers/2612.06318",
-      "description": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
-      "published": "2026-12-02T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 12,
-      "is_new": false
-    },
-    {
-      "id": "da56167f9163a96ac098df0dc325a1b7",
-      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
-      "url": "https://huggingface.co/papers/2612.04759",
-      "description": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models",
-      "published": "2026-12-02T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 2,
-      "is_new": false
-    },
-    {
-      "id": "922f95cf10368cd40f321b7690bece61",
-      "title": "Probabilistic Transformers for Generative Models",
-      "url": "https://huggingface.co/papers/2612.05810",
-      "description": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly repr",
-      "published": "2026-12-02T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 14,
-      "is_new": false
-    },
-    {
-      "id": "5a40b056f6ee5a6c9a8da3d91eb8a5cd",
-      "title": "Towards Training Your Language Flow Model from Scratch",
-      "url": "https://huggingface.co/papers/2612.06003",
-      "description": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable ",
-      "published": "2026-12-02T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 8,
       "is_new": false
     },
     {
@@ -678,6 +626,19 @@
       "is_new": false
     },
     {
+      "id": "24ef2d45c8c887d8601d4082d2d1ced8",
+      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+      "url": "https://huggingface.co/papers/2612.03822",
+      "description": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot",
+      "published": "2026-12-01T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 12,
+      "is_new": true
+    },
+    {
       "id": "1e04779ba5e7adbba73c1039d3d44648",
       "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
       "url": "https://huggingface.co/papers/2603.26738",
@@ -688,45 +649,6 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 3,
-      "is_new": false
-    },
-    {
-      "id": "2c4491431f6114c7899b1f46d4f09727",
-      "title": "Variable-size Discovery and Representation of Atomic Propositions",
-      "url": "https://huggingface.co/papers/2612.04123",
-      "description": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing ",
-      "published": "2026-12-01T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 10,
-      "is_new": false
-    },
-    {
-      "id": "c8c5201e59058cf897d2ca251d696d09",
-      "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
-      "url": "https://huggingface.co/papers/2612.03699",
-      "description": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to change",
-      "published": "2026-12-01T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 2,
-      "is_new": false
-    },
-    {
-      "id": "1ca5df870ad0f36c51ee63011ac2487e",
-      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-      "url": "https://huggingface.co/papers/2612.04567",
-      "description": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the ",
-      "published": "2026-12-01T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
       "is_new": false
     },
     {
@@ -842,6 +764,19 @@
       "is_new": false
     },
     {
+      "id": "f3cd72987ad371b048abf0b655572eeb",
+      "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+      "url": "https://huggingface.co/papers/2612.00794",
+      "description": "We propose ProxyCam, a proxy-conditioned framework for video reshooting under extreme viewpoint changes. This requires accurately inferring how scene content appears from a new viewpoint and synthesiz",
+      "published": "2026-11-30T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
+      "is_new": true
+    },
+    {
       "id": "ec44cae850d7d7b4312c8ab3edcb9977",
       "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
       "url": "https://huggingface.co/papers/2612.02599",
@@ -909,6 +844,45 @@
       "is_new": false
     },
     {
+      "id": "fc8e90d0d30e1c9267af15547c3d0528",
+      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+      "url": "https://huggingface.co/papers/2611.38624",
+      "description": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion",
+      "published": "2026-11-27T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 7,
+      "is_new": true
+    },
+    {
+      "id": "395e52e37bce12666901e20599d34004",
+      "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+      "url": "https://huggingface.co/papers/2611.38824",
+      "description": "Interactive co-speech motion generation requires responding to both participants' speech and the preceding exchange while maintaining coherent motion as speech arrives. However, conditioning on separa",
+      "published": "2026-11-27T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 6,
+      "is_new": true
+    },
+    {
+      "id": "fd747a429dec1d588eb9d3ecb20d984d",
+      "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+      "url": "https://huggingface.co/papers/2611.38651",
+      "description": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliab",
+      "published": "2026-11-27T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 6,
+      "is_new": true
+    },
+    {
       "id": "0d48551281dbb6d0f3d6f19c8a667908",
       "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
       "url": "https://huggingface.co/papers/2611.36740",
@@ -922,6 +896,19 @@
       "is_new": false
     },
     {
+      "id": "2d609dabd300219749d38d9ebdb43046",
+      "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+      "url": "https://huggingface.co/papers/2611.34292",
+      "description": "Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing a",
+      "published": "2026-11-24T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 2,
+      "is_new": true
+    },
+    {
       "id": "03e4c7310a55988fcd057e40eccf00b3",
       "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
       "url": "https://huggingface.co/papers/2611.33145",
@@ -933,6 +920,19 @@
       "category": "research",
       "likes": 4,
       "is_new": false
+    },
+    {
+      "id": "4b3da1b281cb8af512735527f030947e",
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "url": "https://huggingface.co/papers/2611.31397",
+      "description": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, c",
+      "published": "2026-11-22T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 10,
+      "is_new": true
     },
     {
       "id": "4d0f514422237e4b8681d968cf668df9",
@@ -1200,8 +1200,8 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 3,
-        "comments": 1,
+        "points": 5,
+        "comments": 2,
         "is_new": true
       },
       {
@@ -1214,7 +1214,7 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 5,
+        "points": 8,
         "comments": 0,
         "is_new": true
       },
@@ -1319,6 +1319,19 @@
     ],
     "research": [
       {
+        "id": "a4a9378b9b0efd7451a7e6a1c8ef7930",
+        "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+        "url": "https://huggingface.co/papers/2612.07395",
+        "description": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is gov",
+        "published": "2026-12-03T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 6,
+        "is_new": true
+      },
+      {
         "id": "309469a0f3283f2f3ca7e635ba60bbc1",
         "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
         "url": "https://huggingface.co/papers/2612.04936",
@@ -1328,7 +1341,7 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 3,
+        "likes": 4,
         "is_new": false
       },
       {
@@ -1384,69 +1397,17 @@
         "is_new": false
       },
       {
-        "id": "c48900984c6926bc6881c10f9a48896e",
-        "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-        "url": "https://huggingface.co/papers/2612.05100",
-        "description": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing a",
-        "published": "2026-12-02T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 2,
-        "is_new": false
-      },
-      {
-        "id": "0534d7c9b56c0345c2e54a89b2f5199c",
-        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-        "url": "https://huggingface.co/papers/2612.06318",
-        "description": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
-        "published": "2026-12-02T19:00:00.000Z",
+        "id": "24ef2d45c8c887d8601d4082d2d1ced8",
+        "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+        "url": "https://huggingface.co/papers/2612.03822",
+        "description": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot",
+        "published": "2026-12-01T19:00:00.000Z",
         "source_id": "hf-papers",
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
         "likes": 12,
-        "is_new": false
-      },
-      {
-        "id": "da56167f9163a96ac098df0dc325a1b7",
-        "title": "Nostos: Towards Place Permanence in Interactive World Generation",
-        "url": "https://huggingface.co/papers/2612.04759",
-        "description": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models",
-        "published": "2026-12-02T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 2,
-        "is_new": false
-      },
-      {
-        "id": "922f95cf10368cd40f321b7690bece61",
-        "title": "Probabilistic Transformers for Generative Models",
-        "url": "https://huggingface.co/papers/2612.05810",
-        "description": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly repr",
-        "published": "2026-12-02T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 14,
-        "is_new": false
-      },
-      {
-        "id": "5a40b056f6ee5a6c9a8da3d91eb8a5cd",
-        "title": "Towards Training Your Language Flow Model from Scratch",
-        "url": "https://huggingface.co/papers/2612.06003",
-        "description": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable ",
-        "published": "2026-12-02T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 8,
-        "is_new": false
+        "is_new": true
       },
       {
         "id": "1e04779ba5e7adbba73c1039d3d44648",
@@ -1462,43 +1423,17 @@
         "is_new": false
       },
       {
-        "id": "2c4491431f6114c7899b1f46d4f09727",
-        "title": "Variable-size Discovery and Representation of Atomic Propositions",
-        "url": "https://huggingface.co/papers/2612.04123",
-        "description": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing ",
-        "published": "2026-12-01T19:00:00.000Z",
+        "id": "f3cd72987ad371b048abf0b655572eeb",
+        "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+        "url": "https://huggingface.co/papers/2612.00794",
+        "description": "We propose ProxyCam, a proxy-conditioned framework for video reshooting under extreme viewpoint changes. This requires accurately inferring how scene content appears from a new viewpoint and synthesiz",
+        "published": "2026-11-30T19:00:00.000Z",
         "source_id": "hf-papers",
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 10,
-        "is_new": false
-      },
-      {
-        "id": "c8c5201e59058cf897d2ca251d696d09",
-        "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
-        "url": "https://huggingface.co/papers/2612.03699",
-        "description": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to change",
-        "published": "2026-12-01T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 2,
-        "is_new": false
-      },
-      {
-        "id": "1ca5df870ad0f36c51ee63011ac2487e",
-        "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-        "url": "https://huggingface.co/papers/2612.04567",
-        "description": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the ",
-        "published": "2026-12-01T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 1,
-        "is_new": false
+        "likes": 0,
+        "is_new": true
       },
       {
         "id": "ec44cae850d7d7b4312c8ab3edcb9977",
@@ -1540,6 +1475,45 @@
         "is_new": false
       },
       {
+        "id": "fc8e90d0d30e1c9267af15547c3d0528",
+        "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+        "url": "https://huggingface.co/papers/2611.38624",
+        "description": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion",
+        "published": "2026-11-27T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 7,
+        "is_new": true
+      },
+      {
+        "id": "395e52e37bce12666901e20599d34004",
+        "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+        "url": "https://huggingface.co/papers/2611.38824",
+        "description": "Interactive co-speech motion generation requires responding to both participants' speech and the preceding exchange while maintaining coherent motion as speech arrives. However, conditioning on separa",
+        "published": "2026-11-27T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 6,
+        "is_new": true
+      },
+      {
+        "id": "fd747a429dec1d588eb9d3ecb20d984d",
+        "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+        "url": "https://huggingface.co/papers/2611.38651",
+        "description": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliab",
+        "published": "2026-11-27T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 6,
+        "is_new": true
+      },
+      {
         "id": "0d48551281dbb6d0f3d6f19c8a667908",
         "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
         "url": "https://huggingface.co/papers/2611.36740",
@@ -1553,6 +1527,19 @@
         "is_new": false
       },
       {
+        "id": "2d609dabd300219749d38d9ebdb43046",
+        "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+        "url": "https://huggingface.co/papers/2611.34292",
+        "description": "Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing a",
+        "published": "2026-11-24T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 2,
+        "is_new": true
+      },
+      {
         "id": "03e4c7310a55988fcd057e40eccf00b3",
         "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
         "url": "https://huggingface.co/papers/2611.33145",
@@ -1564,6 +1551,19 @@
         "category": "research",
         "likes": 4,
         "is_new": false
+      },
+      {
+        "id": "4b3da1b281cb8af512735527f030947e",
+        "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+        "url": "https://huggingface.co/papers/2611.31397",
+        "description": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, c",
+        "published": "2026-11-22T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 10,
+        "is_new": true
       },
       {
         "id": "4d0f514422237e4b8681d968cf668df9",
