@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-08T01:41:21.754086+00:00",
+  "last_updated": "2026-12-08T04:18:08.973312+00:00",
   "total_entries": 110,
-  "new_entries": 32,
+  "new_entries": 11,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -165,7 +165,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c6fab0bbe29f155cb7fbda665133be05",
@@ -177,7 +177,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "677b73aa45b503d94927cb1bec5ec695",
@@ -189,7 +189,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "eb83a6abd779835fe2379731d4a9e0bf",
@@ -201,7 +201,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e8a96d366924fa9d24a8c5ac244b3e1f",
@@ -213,7 +213,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3260117fa13fea468b37b76c45c90147",
@@ -225,7 +225,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "65a1f3ff5d732565d5fd1206d2b0cc1d",
@@ -237,7 +237,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0a70beeae70faba757637b4396f7b622",
@@ -779,7 +779,7 @@
       "category": "news",
       "points": 2,
       "comments": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3fc348dc26e58d665862c760f540d3ca",
@@ -791,7 +791,7 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "50796130",
@@ -804,8 +804,8 @@
       "source_icon": "🟧",
       "category": "news",
       "points": 16,
-      "comments": 15,
-      "is_new": true
+      "comments": 17,
+      "is_new": false
     },
     {
       "id": "344eb401412d9b45f8ad35a74262d4f1",
@@ -831,7 +831,7 @@
       "category": "news",
       "points": 1,
       "comments": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "50791934",
@@ -947,7 +947,7 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1f2266d645acbb6e19793116106437f7",
@@ -995,9 +995,35 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 885,
-      "comments": 496,
+      "points": 886,
+      "comments": 497,
       "is_new": false
+    },
+    {
+      "id": "28d05d9811a495c542f1605e7d1344bf",
+      "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+      "url": "https://huggingface.co/papers/2612.07585",
+      "description": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet th",
+      "published": "2026-12-03T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 11,
+      "is_new": true
+    },
+    {
+      "id": "89e8bc65f40c7c56bea812ea8cb33a78",
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.07983",
+      "description": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geom",
+      "published": "2026-12-03T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 11,
+      "is_new": true
     },
     {
       "id": "2426a08ac1d22fac87d431c51cc34eac",
@@ -1010,7 +1036,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a140c87b3d6252022b40f233a6f6018e",
@@ -1022,8 +1048,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 1,
-      "is_new": true
+      "likes": 2,
+      "is_new": false
     },
     {
       "id": "57ee584a6a149d80eb38601f82d8d68f",
@@ -1036,7 +1062,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ca0e9d3d0a05531322280b0110d886f3",
@@ -1049,97 +1075,71 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 3,
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "f11fd24a6b364bae7b53615143df3868",
-      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
-      "url": "https://huggingface.co/papers/2612.07837",
-      "description": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data ",
-      "published": "2026-12-03T19:00:00.000Z",
+      "id": "f57668eed14beb93ecfaa53e95510d66",
+      "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
+      "url": "https://huggingface.co/papers/2612.05684",
+      "description": "AI generated video detection aims to distinguish synthetic content from real videos. Dense readout aggregates features from pretrained visual encoders into video level representations. However, proces",
+      "published": "2026-12-02T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 2,
+      "likes": 1,
       "is_new": true
     },
     {
-      "id": "22b1f3b04cd212bda89a31ae52db10ac",
-      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-      "url": "https://huggingface.co/papers/2612.07857",
-      "description": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to t",
-      "published": "2026-12-03T19:00:00.000Z",
+      "id": "09b53451e3892fddf65b5cde16ad2224",
+      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+      "url": "https://huggingface.co/papers/2612.04831",
+      "description": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs an",
+      "published": "2026-12-02T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 0,
+      "likes": 1,
       "is_new": true
     },
     {
-      "id": "7fe6fcfd1ebac01ab94d36122b413c06",
-      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
-      "url": "https://huggingface.co/papers/2612.07718",
-      "description": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to ",
-      "published": "2026-12-03T19:00:00.000Z",
+      "id": "a019e756d91ec8f41da70d59f3ee3b49",
+      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+      "url": "https://huggingface.co/papers/2612.05701",
+      "description": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to imp",
+      "published": "2026-12-02T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 2,
+      "likes": 30,
       "is_new": true
     },
     {
-      "id": "9b3d90a122c31fa81e23802f619c43bf",
-      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-      "url": "https://huggingface.co/papers/2612.07331",
-      "description": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its p",
-      "published": "2026-12-03T19:00:00.000Z",
+      "id": "a025923d383b3b4ee0a144818db433c5",
+      "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
+      "url": "https://huggingface.co/papers/2612.05662",
+      "description": "Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating these queries to cover image observations an",
+      "published": "2026-12-02T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 8,
+      "likes": 10,
       "is_new": true
     },
     {
-      "id": "f16c57a9d2238cb2552977bdaadd1c95",
-      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
-      "url": "https://huggingface.co/papers/2611.02509",
-      "description": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers. Such subliminal learning can",
-      "published": "2026-12-03T19:00:00.000Z",
+      "id": "83ecebe1346a187f7ab3c0007315c161",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "url": "https://huggingface.co/papers/2612.05429",
+      "description": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer ",
+      "published": "2026-12-02T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 8,
-      "is_new": true
-    },
-    {
-      "id": "964f0fde37030f2a9c33a9280510ded9",
-      "title": "Asynchronous Agentic Poisoning",
-      "url": "https://huggingface.co/papers/2612.06851",
-      "description": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memor",
-      "published": "2026-12-03T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 14,
-      "is_new": true
-    },
-    {
-      "id": "d0d735d4776c6d9056636305c55b7708",
-      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-      "url": "https://huggingface.co/papers/2612.07985",
-      "description": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a",
-      "published": "2026-12-03T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 4,
+      "likes": 97,
       "is_new": true
     },
     {
@@ -1153,7 +1153,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9fa58dad490c30a8bae6380b04fe43c2",
@@ -1166,7 +1166,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2b538a288f0533d18934e9da7d9d8e70",
@@ -1179,7 +1179,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e1e36ce3d73e84fc710f9dbde4ef934e",
@@ -1191,34 +1191,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 2,
-      "is_new": true
-    },
-    {
-      "id": "ac7db5deba38bba46972ae2e717c7b19",
-      "title": "InterPlay: Bridging Physical Simulation and Flexible Video Generation",
-      "url": "https://huggingface.co/papers/2612.05419",
-      "description": "Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often violate basic physics. Grounding generation in a physics simulator is a promising reme",
-      "published": "2026-12-02T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
-      "is_new": true
-    },
-    {
-      "id": "727bc37f19cc0084639c4d7f63f91cf0",
-      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-      "url": "https://huggingface.co/papers/2612.06456",
-      "description": "In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's in",
-      "published": "2026-12-02T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 2,
-      "is_new": true
+      "likes": 3,
+      "is_new": false
     },
     {
       "id": "50732905",
@@ -1289,6 +1263,33 @@
       "points": 2,
       "comments": 0,
       "is_new": false
+    },
+    {
+      "id": "50720938",
+      "title": "Beyond the Best Team",
+      "url": "https://news.ycombinator.com/item?id=50720938",
+      "description": "",
+      "published": "2026-12-01T20:59:03Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 1,
+      "comments": 0,
+      "is_new": false
+    },
+    {
+      "id": "412a9e93d13c3de0fcb4ab3158b6429f",
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "url": "https://huggingface.co/papers/2611.39809",
+      "description": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtu",
+      "published": "2026-12-01T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
     }
   ],
   "by_category": {
@@ -1411,7 +1412,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "c6fab0bbe29f155cb7fbda665133be05",
@@ -1423,7 +1424,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "677b73aa45b503d94927cb1bec5ec695",
@@ -1435,7 +1436,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "eb83a6abd779835fe2379731d4a9e0bf",
@@ -1447,7 +1448,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "e8a96d366924fa9d24a8c5ac244b3e1f",
@@ -1459,7 +1460,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "3260117fa13fea468b37b76c45c90147",
@@ -1471,7 +1472,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "65a1f3ff5d732565d5fd1206d2b0cc1d",
@@ -1483,7 +1484,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "dd2258af7ac2a578bd78104f8833f26d",
@@ -1545,7 +1546,7 @@
         "category": "news",
         "points": 2,
         "comments": 0,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "3fc348dc26e58d665862c760f540d3ca",
@@ -1557,7 +1558,7 @@
         "source_name": "The Verge AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "50796130",
@@ -1570,8 +1571,8 @@
         "source_icon": "🟧",
         "category": "news",
         "points": 16,
-        "comments": 15,
-        "is_new": true
+        "comments": 17,
+        "is_new": false
       },
       {
         "id": "344eb401412d9b45f8ad35a74262d4f1",
@@ -1597,7 +1598,7 @@
         "category": "news",
         "points": 1,
         "comments": 0,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "50791934",
