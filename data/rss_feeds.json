@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09T02:31:39.979187+00:00",
+  "last_updated": "2026-12-09T03:35:15.973726+00:00",
   "total_entries": 110,
-  "new_entries": 27,
+  "new_entries": 34,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -1002,6 +1002,58 @@
       "is_new": false
     },
     {
+      "id": "f9deeefa4e97cd65006eec509270c580",
+      "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+      "url": "https://huggingface.co/papers/2612.11880",
+      "description": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of d",
+      "published": "2026-12-06T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 9,
+      "is_new": true
+    },
+    {
+      "id": "86e99a8adecb0cc4bfb12cb8463ac362",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "url": "https://huggingface.co/papers/2612.11717",
+      "description": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met",
+      "published": "2026-12-06T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 5,
+      "is_new": true
+    },
+    {
+      "id": "a6c4fc52d3968bbd26e177a21ecb5142",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "url": "https://huggingface.co/papers/2612.11333",
+      "description": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streami",
+      "published": "2026-12-06T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 2,
+      "is_new": true
+    },
+    {
+      "id": "a9ee17169b173ee25c051e933bd90242",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "url": "https://huggingface.co/papers/2612.11712",
+      "description": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable com",
+      "published": "2026-12-06T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 22,
+      "is_new": true
+    },
+    {
       "id": "1aadb74546b71168057a5ea0e8116ff4",
       "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
       "url": "https://huggingface.co/papers/2612.11154",
@@ -1067,69 +1119,17 @@
       "is_new": true
     },
     {
-      "id": "1e205f2b0520298ec27b7bd5cc0a6bbe",
-      "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
-      "url": "https://huggingface.co/papers/2612.10511",
-      "description": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that",
-      "published": "2026-12-06T19:00:00.000Z",
+      "id": "602f60e10d260b25fdda6ea5e83a616b",
+      "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "url": "https://huggingface.co/papers/2612.09708",
+      "description": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully o",
+      "published": "2026-12-05T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 2,
-      "is_new": false
-    },
-    {
-      "id": "66935f159eb68a616c1c19f3cafa87b1",
-      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-      "url": "https://huggingface.co/papers/2612.11484",
-      "description": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scali",
-      "published": "2026-12-06T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 9,
-      "is_new": false
-    },
-    {
-      "id": "ec5c8feb0b28380c1e9fbd64a4063cac",
-      "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies",
-      "url": "https://huggingface.co/papers/2612.10781",
-      "description": "Task success is the standard filter for keeping robot demonstrations. Yet successful demonstrations can still make strong visuomotor policies freeze in place or fail under new camera views. Our key in",
-      "published": "2026-12-06T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 5,
-      "is_new": false
-    },
-    {
-      "id": "862357a815ac0bd408884255eba83703",
-      "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
-      "url": "https://huggingface.co/papers/2612.11421",
-      "description": "In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end performance: delays propagate across devices, while local speedups often fail to sh",
-      "published": "2026-12-06T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 2,
-      "is_new": false
-    },
-    {
-      "id": "039fdac2be7859c6393e731e27ca6597",
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "url": "https://huggingface.co/papers/2612.11691",
-      "description": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace",
-      "published": "2026-12-06T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
-      "is_new": false
+      "likes": 10,
+      "is_new": true
     },
     {
       "id": "11a9418bb5f0a164290635689250d735",
@@ -1145,32 +1145,6 @@
       "is_new": true
     },
     {
-      "id": "eac0322097ca3d3225998f5d81056cf0",
-      "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions",
-      "url": "https://huggingface.co/papers/2612.10113",
-      "description": "An ophthalmic examination records several 2D modalities, an OCT volume and the en-face image registered to it. Clinicians often read several of these images together. However, existing generative mode",
-      "published": "2026-12-05T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
-      "is_new": true
-    },
-    {
-      "id": "a2a01d226d07c1597c0ec33215941f5d",
-      "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
-      "url": "https://huggingface.co/papers/2612.10013",
-      "description": "Robotic reward models provide fine-grained feedback for policy learning by estimating task progress from visual observations. However, existing training datasets contain limited failure examples, ofte",
-      "published": "2026-12-05T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
-      "is_new": false
-    },
-    {
       "id": "50776066",
       "title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
       "url": "https://github.com/allenjoseph05/pithio",
@@ -1183,6 +1157,19 @@
       "points": 3,
       "comments": 0,
       "is_new": false
+    },
+    {
+      "id": "9a2206b63e7b72f72c92bbcdbf7aa6f0",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "url": "https://huggingface.co/papers/2612.00568",
+      "description": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the qu",
+      "published": "2026-12-04T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 3,
+      "is_new": true
     },
     {
       "id": "eb147ac13021a8a942716858d7f19c50",
@@ -1224,6 +1211,32 @@
       "is_new": false
     },
     {
+      "id": "410cff5447f38d6b89eb8c3f0aaf5218",
+      "title": "Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion",
+      "url": "https://huggingface.co/papers/2612.05042",
+      "description": "Modern creative workflows are inherently layered: editors expect to isolate, replace, insert, or remove a single object while leaving the rest of the scene untouched. Yet generative models treat every",
+      "published": "2026-12-03T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
+      "id": "06f0aa6babd16acb3eb3c23b2db59c4e",
+      "title": "Be Precise: Enriching Pretrained Generators with Structured Attribute Control",
+      "url": "https://huggingface.co/papers/2612.08204",
+      "description": "Modern generative models increasingly emphasize open-ended control through natural language. Yet, many real-world applications demand a different capability: the ability to precisely generate content ",
+      "published": "2026-12-03T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 4,
+      "is_new": true
+    },
+    {
       "id": "442dc70e7ed8cd14849a184a95492d9e",
       "title": "Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought",
       "url": "https://huggingface.co/papers/2612.07018",
@@ -1248,19 +1261,6 @@
       "category": "research",
       "likes": 0,
       "is_new": true
-    },
-    {
-      "id": "993c4dec830ca0341f1d4337b2ec7133",
-      "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
-      "url": "https://huggingface.co/papers/2612.08354",
-      "description": "The Platonic Representation Hypothesis holds that the representations of models trained on different modalities converge, as scale grows, toward a shared model of reality. The debate has focused on ho",
-      "published": "2026-12-03T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
-      "is_new": false
     },
     {
       "id": "3cd31e9853bc40a717b4274996c21aac",
