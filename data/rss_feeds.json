@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-20T23:28:19.469229+00:00",
+  "last_updated": "2026-12-21T04:56:08.012705+00:00",
   "total_entries": 70,
-  "new_entries": 1,
+  "new_entries": 10,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -132,18 +132,6 @@
       "is_new": false
     },
     {
-      "id": "af6887151699efb280b37cc85c601f9b",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "description": "The same model powering Muse's voice interactions is now available to developers.",
-      "published": "Thu, 17 Dec 2026 18:00:31 +0000",
-      "source_id": "techcrunch-ai",
-      "source_name": "TechCrunch AI",
-      "source_icon": "📰",
-      "category": "news",
-      "is_new": false
-    },
-    {
       "id": "6c602677ac5db2bb8128d4d3e28fb67a",
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -214,6 +202,18 @@
       "source_icon": "📰",
       "category": "news",
       "is_new": false
+    },
+    {
+      "id": "7e12dc6a3163db92441ceef781734acb",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "published": "Mon, 21 Dec 2026 01:00:00 +0000",
+      "source_id": "techcrunch-ai",
+      "source_name": "TechCrunch AI",
+      "source_icon": "📰",
+      "category": "news",
+      "is_new": true
     },
     {
       "id": "f66a0a1a227edc420d79ddbb4ea7b625",
@@ -288,11 +288,23 @@
       "is_new": false
     },
     {
-      "id": "e3c49bf4f5297d4edb1c37b2ec46e6f5",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a gr",
-      "published": "2026-12-20T06:59:15-05:00",
+      "id": "67b217a77e66c4a4db500ae00a4bad1b",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal mode",
+      "published": "2026-12-20T21:08:49-05:00",
+      "source_id": "theverge-ai",
+      "source_name": "The Verge AI",
+      "source_icon": "📰",
+      "category": "news",
+      "is_new": true
+    },
+    {
+      "id": "7266f9ca1ce32b2e7f56281993f12e5f",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went",
+      "published": "2026-12-20T18:34:02-05:00",
       "source_id": "theverge-ai",
       "source_name": "The Verge AI",
       "source_icon": "📰",
@@ -300,11 +312,11 @@
       "is_new": false
     },
     {
-      "id": "7266f9ca1ce32b2e7f56281993f12e5f",
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went",
-      "published": "2026-12-19T19:06:08-05:00",
+      "id": "e3c49bf4f5297d4edb1c37b2ec46e6f5",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a gr",
+      "published": "2026-12-20T06:59:15-05:00",
       "source_id": "theverge-ai",
       "source_name": "The Verge AI",
       "source_icon": "📰",
@@ -440,16 +452,17 @@
       "is_new": false
     },
     {
-      "id": "8876cc60731048582b8b6ee5bbcb9a34",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "description": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to un",
-      "published": "2026-12-17T19:37:57-05:00",
-      "source_id": "theverge-ai",
-      "source_name": "The Verge AI",
-      "source_icon": "📰",
-      "category": "news",
-      "is_new": false
+      "id": "464207528fa6e535cee5f11af3c864d9",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "url": "https://huggingface.co/papers/2612.30215",
+      "description": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific",
+      "published": "2026-12-17T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 2,
+      "is_new": true
     },
     {
       "id": "50939015",
@@ -520,19 +533,6 @@
       "is_new": false
     },
     {
-      "id": "4828e5df85de8f5e2483b80473c0c1fa",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "url": "https://huggingface.co/papers/2612.29449",
-      "description": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass ",
-      "published": "2026-12-17T13:59:59.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 2,
-      "is_new": false
-    },
-    {
       "id": "3a120740abfd18c7b1d806af35ce2098",
       "title": "Joint Discrete Diffusion",
       "url": "https://huggingface.co/papers/2612.29437",
@@ -559,19 +559,6 @@
       "is_new": false
     },
     {
-      "id": "ea5f156df41bf8c26e0ae09d9092b87b",
-      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
-      "url": "https://huggingface.co/papers/2612.29327",
-      "description": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan",
-      "published": "2026-12-17T13:27:25.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 4,
-      "is_new": false
-    },
-    {
       "id": "50935015",
       "title": "Show HN: Peak, autoresearch for your pull requests",
       "url": "https://peak.unfoldml.com/",
@@ -583,19 +570,6 @@
       "category": "news",
       "points": 4,
       "comments": 0,
-      "is_new": false
-    },
-    {
-      "id": "946c2bbe708fd32a0af86e545d4691e1",
-      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
-      "url": "https://huggingface.co/papers/2612.28870",
-      "description": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they",
-      "published": "2026-12-17T10:03:22.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 2,
       "is_new": false
     },
     {
@@ -622,7 +596,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 88,
+      "likes": 89,
       "is_new": false
     },
     {
@@ -648,7 +622,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 7,
+      "likes": 8,
       "is_new": false
     },
     {
@@ -675,19 +649,6 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 4,
-      "is_new": false
-    },
-    {
-      "id": "6dd236e776360fb3a08324255b86b696",
-      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-      "url": "https://huggingface.co/papers/2612.28044",
-      "description": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting exec",
-      "published": "2026-12-17T01:55:04.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 9,
       "is_new": false
     },
     {
@@ -718,6 +679,45 @@
       "is_new": false
     },
     {
+      "id": "198c68ca32f78ada14d3418b8771d33d",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "url": "https://huggingface.co/papers/2612.29491",
+      "description": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline",
+      "published": "2026-12-16T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 5,
+      "is_new": true
+    },
+    {
+      "id": "4d51eb2e3ac8309a9e8b3fcdda1c72a2",
+      "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.22483",
+      "description": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, ",
+      "published": "2026-12-16T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
+      "id": "ef664a01151de0bc1dfbf5afdc955863",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://huggingface.co/papers/2612.28863",
+      "description": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hide",
+      "published": "2026-12-16T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 19,
+      "is_new": true
+    },
+    {
       "id": "199299bc72ad84d5a7a5133249661093",
       "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
       "url": "https://huggingface.co/papers/2612.29367",
@@ -741,19 +741,6 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 11,
-      "is_new": false
-    },
-    {
-      "id": "21f7edc767492e654170f34f25bd896e",
-      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
-      "url": "https://huggingface.co/papers/2612.27545",
-      "description": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing",
-      "published": "2026-12-16T16:20:47.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 3,
       "is_new": false
     },
     {
@@ -796,19 +783,6 @@
       "category": "news",
       "points": 131,
       "comments": 63,
-      "is_new": false
-    },
-    {
-      "id": "1859c759e86c5197475943dd399631ef",
-      "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
-      "url": "https://huggingface.co/papers/2612.23820",
-      "description": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite cr",
-      "published": "2026-12-15T01:08:04.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
       "is_new": false
     },
     {
@@ -907,19 +881,6 @@
       "is_new": false
     },
     {
-      "id": "717d25eb7458b57f035899b1879fc881",
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "url": "https://huggingface.co/papers/2612.23279",
-      "description": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech ",
-      "published": "2026-12-13T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 101,
-      "is_new": false
-    },
-    {
       "id": "50871130",
       "title": "Show HN: Owl my fork of Proton's Lumo Code",
       "url": "https://github.com/NemesisHubris/owl",
@@ -934,6 +895,19 @@
       "is_new": false
     },
     {
+      "id": "a22a7a86464f681157d1ed38ab7782b4",
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "url": "https://huggingface.co/papers/2612.20556",
+      "description": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired too",
+      "published": "2026-12-12T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 7,
+      "is_new": true
+    },
+    {
       "id": "50867179",
       "title": "Show HN: Zerogravity: An inference stack your agents can program live in Rust",
       "url": "https://github.com/abird-ai/zerogravity",
@@ -946,6 +920,32 @@
       "points": 5,
       "comments": 0,
       "is_new": false
+    },
+    {
+      "id": "03052f3bd7ad8a9b4e9616d851f65f71",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "url": "https://huggingface.co/papers/2612.10994",
+      "description": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide w",
+      "published": "2026-12-07T07:52:03.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 17,
+      "is_new": true
+    },
+    {
+      "id": "599e3ea766806e621ca5d5cbc429ebcb",
+      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+      "url": "https://huggingface.co/papers/2612.11317",
+      "description": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and bi",
+      "published": "2026-12-06T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 8,
+      "is_new": true
     }
   ],
   "by_category": {
@@ -1035,18 +1035,6 @@
         "is_new": false
       },
       {
-        "id": "af6887151699efb280b37cc85c601f9b",
-        "title": "Meta’s Muse wants to be the voice of your app",
-        "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-        "description": "The same model powering Muse's voice interactions is now available to developers.",
-        "published": "Thu, 17 Dec 2026 18:00:31 +0000",
-        "source_id": "techcrunch-ai",
-        "source_name": "TechCrunch AI",
-        "source_icon": "📰",
-        "category": "news",
-        "is_new": false
-      },
-      {
         "id": "6c602677ac5db2bb8128d4d3e28fb67a",
         "title": "‘Dune’ director says ‘there’s no AI in the film’",
         "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -1117,6 +1105,18 @@
         "source_icon": "📰",
         "category": "news",
         "is_new": false
+      },
+      {
+        "id": "7e12dc6a3163db92441ceef781734acb",
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "published": "Mon, 21 Dec 2026 01:00:00 +0000",
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": true
       },
       {
         "id": "f66a0a1a227edc420d79ddbb4ea7b625",
@@ -1191,11 +1191,23 @@
         "is_new": false
       },
       {
-        "id": "e3c49bf4f5297d4edb1c37b2ec46e6f5",
-        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-        "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a gr",
-        "published": "2026-12-20T06:59:15-05:00",
+        "id": "67b217a77e66c4a4db500ae00a4bad1b",
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal mode",
+        "published": "2026-12-20T21:08:49-05:00",
+        "source_id": "theverge-ai",
+        "source_name": "The Verge AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": true
+      },
+      {
+        "id": "7266f9ca1ce32b2e7f56281993f12e5f",
+        "title": "The year AI got better, and the backlash got worse",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went",
+        "published": "2026-12-20T18:34:02-05:00",
         "source_id": "theverge-ai",
         "source_name": "The Verge AI",
         "source_icon": "📰",
@@ -1203,11 +1215,11 @@
         "is_new": false
       },
       {
-        "id": "7266f9ca1ce32b2e7f56281993f12e5f",
-        "title": "The year AI got better, and the backlash got worse",
-        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-        "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went",
-        "published": "2026-12-19T19:06:08-05:00",
+        "id": "e3c49bf4f5297d4edb1c37b2ec46e6f5",
+        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a gr",
+        "published": "2026-12-20T06:59:15-05:00",
         "source_id": "theverge-ai",
         "source_name": "The Verge AI",
         "source_icon": "📰",
@@ -1303,33 +1315,21 @@
         "source_icon": "📰",
         "category": "news",
         "is_new": false
-      },
-      {
-        "id": "a76f35cf4431a88a4a8e7b52ddf72b1f",
-        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-        "description": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real",
-        "published": "2026-12-18T08:00:03-05:00",
-        "source_id": "theverge-ai",
-        "source_name": "The Verge AI",
-        "source_icon": "📰",
-        "category": "news",
-        "is_new": false
       }
     ],
     "research": [
       {
-        "id": "4828e5df85de8f5e2483b80473c0c1fa",
-        "title": "AMoMo: The Future as a Query for World Motion Models",
-        "url": "https://huggingface.co/papers/2612.29449",
-        "description": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass ",
-        "published": "2026-12-17T13:59:59.000Z",
+        "id": "464207528fa6e535cee5f11af3c864d9",
+        "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+        "url": "https://huggingface.co/papers/2612.30215",
+        "description": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific",
+        "published": "2026-12-17T19:00:00.000Z",
         "source_id": "hf-papers",
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
         "likes": 2,
-        "is_new": false
+        "is_new": true
       },
       {
         "id": "3a120740abfd18c7b1d806af35ce2098",
@@ -1358,32 +1358,6 @@
         "is_new": false
       },
       {
-        "id": "ea5f156df41bf8c26e0ae09d9092b87b",
-        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
-        "url": "https://huggingface.co/papers/2612.29327",
-        "description": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan",
-        "published": "2026-12-17T13:27:25.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 4,
-        "is_new": false
-      },
-      {
-        "id": "946c2bbe708fd32a0af86e545d4691e1",
-        "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
-        "url": "https://huggingface.co/papers/2612.28870",
-        "description": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they",
-        "published": "2026-12-17T10:03:22.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 2,
-        "is_new": false
-      },
-      {
         "id": "60ceddde17a38ab9599c0b35d1b05dc4",
         "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
         "url": "https://huggingface.co/papers/2612.28817",
@@ -1393,7 +1367,7 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 88,
+        "likes": 89,
         "is_new": false
       },
       {
@@ -1419,7 +1393,7 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 7,
+        "likes": 8,
         "is_new": false
       },
       {
@@ -1449,19 +1423,6 @@
         "is_new": false
       },
       {
-        "id": "6dd236e776360fb3a08324255b86b696",
-        "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-        "url": "https://huggingface.co/papers/2612.28044",
-        "description": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting exec",
-        "published": "2026-12-17T01:55:04.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 9,
-        "is_new": false
-      },
-      {
         "id": "9cc22e897f0c5ffaadcb3b8726a23b3b",
         "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
         "url": "https://huggingface.co/papers/2612.27739",
@@ -1473,6 +1434,45 @@
         "category": "research",
         "likes": 1,
         "is_new": false
+      },
+      {
+        "id": "198c68ca32f78ada14d3418b8771d33d",
+        "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+        "url": "https://huggingface.co/papers/2612.29491",
+        "description": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline",
+        "published": "2026-12-16T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 5,
+        "is_new": true
+      },
+      {
+        "id": "4d51eb2e3ac8309a9e8b3fcdda1c72a2",
+        "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+        "url": "https://huggingface.co/papers/2612.22483",
+        "description": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, ",
+        "published": "2026-12-16T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 1,
+        "is_new": true
+      },
+      {
+        "id": "ef664a01151de0bc1dfbf5afdc955863",
+        "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+        "url": "https://huggingface.co/papers/2612.28863",
+        "description": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hide",
+        "published": "2026-12-16T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 19,
+        "is_new": true
       },
       {
         "id": "199299bc72ad84d5a7a5133249661093",
@@ -1498,32 +1498,6 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 11,
-        "is_new": false
-      },
-      {
-        "id": "21f7edc767492e654170f34f25bd896e",
-        "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
-        "url": "https://huggingface.co/papers/2612.27545",
-        "description": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing",
-        "published": "2026-12-16T16:20:47.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 3,
-        "is_new": false
-      },
-      {
-        "id": "1859c759e86c5197475943dd399631ef",
-        "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
-        "url": "https://huggingface.co/papers/2612.23820",
-        "description": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite cr",
-        "published": "2026-12-15T01:08:04.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 1,
         "is_new": false
       },
       {
@@ -1566,17 +1540,43 @@
         "is_new": false
       },
       {
-        "id": "717d25eb7458b57f035899b1879fc881",
-        "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-        "url": "https://huggingface.co/papers/2612.23279",
-        "description": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech ",
-        "published": "2026-12-13T19:00:00.000Z",
+        "id": "a22a7a86464f681157d1ed38ab7782b4",
+        "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+        "url": "https://huggingface.co/papers/2612.20556",
+        "description": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired too",
+        "published": "2026-12-12T19:00:00.000Z",
         "source_id": "hf-papers",
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 101,
-        "is_new": false
+        "likes": 7,
+        "is_new": true
+      },
+      {
+        "id": "03052f3bd7ad8a9b4e9616d851f65f71",
+        "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+        "url": "https://huggingface.co/papers/2612.10994",
+        "description": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide w",
+        "published": "2026-12-07T07:52:03.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 17,
+        "is_new": true
+      },
+      {
+        "id": "599e3ea766806e621ca5d5cbc429ebcb",
+        "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+        "url": "https://huggingface.co/papers/2612.11317",
+        "description": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and bi",
+        "published": "2026-12-06T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 8,
+        "is_new": true
       }
     ]
   }
