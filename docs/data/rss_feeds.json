@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21T04:56:08.012705+00:00",
+  "last_updated": "2026-12-21T05:25:56.893681+00:00",
   "total_entries": 70,
-  "new_entries": 10,
+  "new_entries": 1,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -141,7 +141,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "938a0448a04e9e2d7117777e08aec365",
@@ -213,7 +213,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f66a0a1a227edc420d79ddbb4ea7b625",
@@ -297,7 +297,7 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7266f9ca1ce32b2e7f56281993f12e5f",
@@ -462,7 +462,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "50939015",
@@ -530,19 +530,6 @@
       "category": "news",
       "points": 7,
       "comments": 2,
-      "is_new": false
-    },
-    {
-      "id": "3a120740abfd18c7b1d806af35ce2098",
-      "title": "Joint Discrete Diffusion",
-      "url": "https://huggingface.co/papers/2612.29437",
-      "description": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra",
-      "published": "2026-12-17T13:59:35.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 5,
       "is_new": false
     },
     {
@@ -688,8 +675,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 5,
-      "is_new": true
+      "likes": 8,
+      "is_new": false
     },
     {
       "id": "4d51eb2e3ac8309a9e8b3fcdda1c72a2",
@@ -702,7 +689,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ef664a01151de0bc1dfbf5afdc955863",
@@ -715,7 +702,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 19,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "199299bc72ad84d5a7a5133249661093",
@@ -904,8 +891,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 7,
-      "is_new": true
+      "likes": 8,
+      "is_new": false
     },
     {
       "id": "50867179",
@@ -922,6 +909,19 @@
       "is_new": false
     },
     {
+      "id": "6ad473ce9d2f3862d6f339cb56dafcbc",
+      "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+      "url": "https://huggingface.co/papers/2612.19738",
+      "description": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to buildi",
+      "published": "2026-12-11T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
+      "is_new": true
+    },
+    {
       "id": "03052f3bd7ad8a9b4e9616d851f65f71",
       "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
       "url": "https://huggingface.co/papers/2612.10994",
@@ -931,8 +931,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 17,
-      "is_new": true
+      "likes": 19,
+      "is_new": false
     },
     {
       "id": "599e3ea766806e621ca5d5cbc429ebcb",
@@ -945,7 +945,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 8,
-      "is_new": true
+      "is_new": false
     }
   ],
   "by_category": {
@@ -1044,7 +1044,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "938a0448a04e9e2d7117777e08aec365",
@@ -1116,7 +1116,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "f66a0a1a227edc420d79ddbb4ea7b625",
@@ -1200,7 +1200,7 @@
         "source_name": "The Verge AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "7266f9ca1ce32b2e7f56281993f12e5f",
@@ -1329,19 +1329,6 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 2,
-        "is_new": true
-      },
-      {
-        "id": "3a120740abfd18c7b1d806af35ce2098",
-        "title": "Joint Discrete Diffusion",
-        "url": "https://huggingface.co/papers/2612.29437",
-        "description": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra",
-        "published": "2026-12-17T13:59:35.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 5,
         "is_new": false
       },
       {
@@ -1445,8 +1432,8 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 5,
-        "is_new": true
+        "likes": 8,
+        "is_new": false
       },
       {
         "id": "4d51eb2e3ac8309a9e8b3fcdda1c72a2",
@@ -1459,7 +1446,7 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 1,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "ef664a01151de0bc1dfbf5afdc955863",
@@ -1472,7 +1459,7 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 19,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "199299bc72ad84d5a7a5133249661093",
@@ -1549,7 +1536,20 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 7,
+        "likes": 8,
+        "is_new": false
+      },
+      {
+        "id": "6ad473ce9d2f3862d6f339cb56dafcbc",
+        "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+        "url": "https://huggingface.co/papers/2612.19738",
+        "description": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to buildi",
+        "published": "2026-12-11T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 0,
         "is_new": true
       },
       {
@@ -1562,8 +1562,8 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 17,
-        "is_new": true
+        "likes": 19,
+        "is_new": false
       },
       {
         "id": "599e3ea766806e621ca5d5cbc429ebcb",
@@ -1576,7 +1576,7 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 8,
-        "is_new": true
+        "is_new": false
       }
     ]
   }
