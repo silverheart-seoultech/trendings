@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-23T22:44:22.661666+00:00",
+  "last_updated": "2026-12-24T00:13:39.415467+00:00",
   "total_entries": 110,
-  "new_entries": 15,
+  "new_entries": 1,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -57,7 +57,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e50e1488e889f82b4ebc7b1c8fe6e047",
@@ -69,7 +69,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e3406e4f99daf1922afe8b7d8a4d4992",
@@ -81,7 +81,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4ff79371721082266bc7a3988162de89",
@@ -777,9 +777,9 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 2,
+      "points": 3,
       "comments": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51025939",
@@ -793,7 +793,7 @@
       "category": "news",
       "points": 1,
       "comments": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "80842a345d8b2e7debe8ce594267ef8d",
@@ -829,7 +829,7 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "11a56e4fa4e48a654ed3413274869cd8",
@@ -841,7 +841,7 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0934072a876ac29b0870902925aaabc6",
@@ -853,7 +853,7 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51017485",
@@ -866,7 +866,7 @@
       "source_icon": "🟧",
       "category": "news",
       "points": 85,
-      "comments": 123,
+      "comments": 125,
       "is_new": false
     },
     {
@@ -986,6 +986,19 @@
       "is_new": false
     },
     {
+      "id": "41e6d4803404c61d3d00741277431051",
+      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+      "url": "https://huggingface.co/papers/2612.37124",
+      "description": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computation",
+      "published": "2026-12-21T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
       "id": "c2dc0d3994b3ba9560eed9cdffd56fa4",
       "title": "VoxWM: A Self-Evolving Voxel World Model",
       "url": "https://huggingface.co/papers/2612.37697",
@@ -996,7 +1009,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "84eab5204f3a25df3ca414c6cec2d85d",
@@ -1009,7 +1022,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6c3747f4022498b7a523849b9cf8d1a1",
@@ -1034,7 +1047,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 10,
+      "likes": 11,
       "is_new": false
     },
     {
@@ -1100,19 +1113,6 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 25,
-      "is_new": false
-    },
-    {
-      "id": "4b91d114bb35812ae8815d72756f193a",
-      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-      "url": "https://huggingface.co/papers/2612.37754",
-      "description": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified eg",
-      "published": "2026-12-21T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 4,
       "is_new": false
     },
     {
@@ -1210,7 +1210,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "306d7a8e4a0fc05f2f3f3f7985ede2d2",
@@ -1249,7 +1249,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "71cd32bbb9a2ccaecb2eae65e89fb1f5",
@@ -1262,7 +1262,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "50964253",
@@ -1305,7 +1305,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "e50e1488e889f82b4ebc7b1c8fe6e047",
@@ -1317,7 +1317,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "e3406e4f99daf1922afe8b7d8a4d4992",
@@ -1329,7 +1329,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "ba944951465edb0695383792b8f80528",
@@ -1545,9 +1545,9 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 2,
+        "points": 3,
         "comments": 0,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "51025939",
@@ -1561,7 +1561,7 @@
         "category": "news",
         "points": 1,
         "comments": 1,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "80842a345d8b2e7debe8ce594267ef8d",
@@ -1597,7 +1597,7 @@
         "source_name": "The Verge AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "11a56e4fa4e48a654ed3413274869cd8",
@@ -1609,7 +1609,7 @@
         "source_name": "The Verge AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "0934072a876ac29b0870902925aaabc6",
@@ -1621,7 +1621,7 @@
         "source_name": "The Verge AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "51017485",
@@ -1634,7 +1634,7 @@
         "source_icon": "🟧",
         "category": "news",
         "points": 85,
-        "comments": 123,
+        "comments": 125,
         "is_new": false
       },
       {
