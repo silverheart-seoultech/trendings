@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-28T00:58:43.163802+00:00",
+  "last_updated": "2026-12-28T05:42:26.616528+00:00",
   "total_entries": 70,
-  "new_entries": 1,
+  "new_entries": 11,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -325,8 +325,8 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 58,
-      "comments": 68,
+      "points": 59,
+      "comments": 70,
       "is_new": false
     },
     {
@@ -602,6 +602,58 @@
       "is_new": false
     },
     {
+      "id": "6e2eb50f9a4f52834770ec38399be5a4",
+      "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+      "url": "https://huggingface.co/papers/2612.40423",
+      "description": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left s",
+      "published": "2026-12-23T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
+      "is_new": true
+    },
+    {
+      "id": "0205cae3caf0f71fb2d1118ce518970e",
+      "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+      "url": "https://huggingface.co/papers/2612.40471",
+      "description": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alon",
+      "published": "2026-12-23T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
+      "is_new": true
+    },
+    {
+      "id": "fd72d3f74149ea2ca72c404f40bb1e2a",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "description": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover ",
+      "published": "2026-12-23T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
+      "id": "97a530c7b3402b1a85ea4a8897d5420b",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "url": "https://huggingface.co/papers/2612.40783",
+      "description": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past",
+      "published": "2026-12-23T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 6,
+      "is_new": true
+    },
+    {
       "id": "565792544e54f73417fbfdddfca68c3a",
       "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
       "url": "https://huggingface.co/papers/2612.41052",
@@ -637,7 +689,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 186,
+      "likes": 189,
       "is_new": false
     },
     {
@@ -664,84 +716,6 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 3,
-      "is_new": false
-    },
-    {
-      "id": "46adc979a63044a3ca69aeb146e9b115",
-      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-      "url": "https://huggingface.co/papers/2612.40749",
-      "description": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or enviro",
-      "published": "2026-12-23T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 9,
-      "is_new": false
-    },
-    {
-      "id": "e1410eed78d8f740f1ffee09b7e6c6f4",
-      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-      "url": "https://huggingface.co/papers/2612.40954",
-      "description": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understandi",
-      "published": "2026-12-23T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 3,
-      "is_new": false
-    },
-    {
-      "id": "320087601b15947548aae76f18249247",
-      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-      "url": "https://huggingface.co/papers/2612.40502",
-      "description": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token s",
-      "published": "2026-12-23T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 14,
-      "is_new": false
-    },
-    {
-      "id": "b8707b47f86f6fa4563e944dea7f7909",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "url": "https://huggingface.co/papers/2612.41432",
-      "description": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc",
-      "published": "2026-12-23T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 10,
-      "is_new": false
-    },
-    {
-      "id": "130615cda32d0f05e4f65718939c28b6",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "url": "https://huggingface.co/papers/2612.41291",
-      "description": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request",
-      "published": "2026-12-23T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 230,
-      "is_new": false
-    },
-    {
-      "id": "0311f7ef327f5a380af908df6be04a45",
-      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-      "url": "https://huggingface.co/papers/2612.40532",
-      "description": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images",
-      "published": "2026-12-23T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 4,
       "is_new": false
     },
     {
@@ -807,6 +781,45 @@
       "is_new": false
     },
     {
+      "id": "38a2234c62917bc67a918ff9e25faa1a",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "description": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching",
+      "published": "2026-12-22T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 4,
+      "is_new": true
+    },
+    {
+      "id": "68fc9ed5d93b22464a8c2c6eab5420cb",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "url": "https://huggingface.co/papers/2612.39241",
+      "description": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multi",
+      "published": "2026-12-22T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 11,
+      "is_new": true
+    },
+    {
+      "id": "a8abdae85837876a7bfa08891a5496c0",
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "url": "https://huggingface.co/papers/2612.40074",
+      "description": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show tha",
+      "published": "2026-12-22T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 8,
+      "is_new": true
+    },
+    {
       "id": "62f9fd062188814d61a605bc734da265",
       "title": "Adaptive Gradient Descent Breaks the Silver Rate",
       "url": "https://huggingface.co/papers/2612.38130",
@@ -820,19 +833,6 @@
       "is_new": false
     },
     {
-      "id": "7c078404a4ded2022acc1cb04367d8bf",
-      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
-      "url": "https://huggingface.co/papers/2612.39025",
-      "description": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting informa",
-      "published": "2026-12-22T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 13,
-      "is_new": false
-    },
-    {
       "id": "e27b5ad02846536a6d564a9aa912d31f",
       "title": "Meta is glasslighting me on smart glasses privacy",
       "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
@@ -843,6 +843,19 @@
       "source_icon": "📰",
       "category": "news",
       "is_new": false
+    },
+    {
+      "id": "6fe3c495759f97ffdea522d80ae555a6",
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "url": "https://huggingface.co/papers/2612.37753",
+      "description": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep p",
+      "published": "2026-12-21T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
     },
     {
       "id": "590e6448a3fad7228b60dca408439438",
@@ -871,30 +884,30 @@
       "is_new": false
     },
     {
-      "id": "6aab897b347582457eb1e8023e337fe8",
-      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-      "url": "https://huggingface.co/papers/2612.37946",
-      "description": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as",
-      "published": "2026-12-21T19:00:00.000Z",
+      "id": "61c3bceaad4136234d965420f76c28ff",
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "url": "https://huggingface.co/papers/2612.34357",
+      "description": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update ",
+      "published": "2026-12-20T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 6,
-      "is_new": false
+      "likes": 32,
+      "is_new": true
     },
     {
-      "id": "e99f89a01864fd1f990dab84b024f648",
-      "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
-      "url": "https://huggingface.co/papers/2612.37326",
-      "description": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations",
-      "published": "2026-12-21T19:00:00.000Z",
+      "id": "1d9a0990af26efbc9a3ae41111201406",
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "url": "https://huggingface.co/papers/2612.35525",
+      "description": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlene",
+      "published": "2026-12-20T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 8,
-      "is_new": false
+      "likes": 1,
+      "is_new": true
     },
     {
       "id": "e75c23c5428f91e51a348c89f697a3b4",
@@ -920,19 +933,6 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 3,
-      "is_new": false
-    },
-    {
-      "id": "a37c3ef8d3b64b4758a2c5ee6e3e89f0",
-      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
-      "url": "https://huggingface.co/papers/2612.31909",
-      "description": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a seconda",
-      "published": "2026-12-18T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 9,
       "is_new": false
     },
     {
@@ -1228,8 +1228,8 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 58,
-        "comments": 68,
+        "points": 59,
+        "comments": 70,
         "is_new": false
       },
       {
@@ -1333,6 +1333,58 @@
     ],
     "research": [
       {
+        "id": "6e2eb50f9a4f52834770ec38399be5a4",
+        "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+        "url": "https://huggingface.co/papers/2612.40423",
+        "description": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left s",
+        "published": "2026-12-23T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 0,
+        "is_new": true
+      },
+      {
+        "id": "0205cae3caf0f71fb2d1118ce518970e",
+        "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+        "url": "https://huggingface.co/papers/2612.40471",
+        "description": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alon",
+        "published": "2026-12-23T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 0,
+        "is_new": true
+      },
+      {
+        "id": "fd72d3f74149ea2ca72c404f40bb1e2a",
+        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "url": "https://huggingface.co/papers/2612.41456",
+        "description": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover ",
+        "published": "2026-12-23T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 1,
+        "is_new": true
+      },
+      {
+        "id": "97a530c7b3402b1a85ea4a8897d5420b",
+        "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+        "url": "https://huggingface.co/papers/2612.40783",
+        "description": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past",
+        "published": "2026-12-23T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 6,
+        "is_new": true
+      },
+      {
         "id": "565792544e54f73417fbfdddfca68c3a",
         "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
         "url": "https://huggingface.co/papers/2612.41052",
@@ -1368,7 +1420,7 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 186,
+        "likes": 189,
         "is_new": false
       },
       {
@@ -1398,82 +1450,43 @@
         "is_new": false
       },
       {
-        "id": "46adc979a63044a3ca69aeb146e9b115",
-        "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-        "url": "https://huggingface.co/papers/2612.40749",
-        "description": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or enviro",
-        "published": "2026-12-23T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 9,
-        "is_new": false
-      },
-      {
-        "id": "e1410eed78d8f740f1ffee09b7e6c6f4",
-        "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-        "url": "https://huggingface.co/papers/2612.40954",
-        "description": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understandi",
-        "published": "2026-12-23T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 3,
-        "is_new": false
-      },
-      {
-        "id": "320087601b15947548aae76f18249247",
-        "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-        "url": "https://huggingface.co/papers/2612.40502",
-        "description": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token s",
-        "published": "2026-12-23T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 14,
-        "is_new": false
-      },
-      {
-        "id": "b8707b47f86f6fa4563e944dea7f7909",
-        "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-        "url": "https://huggingface.co/papers/2612.41432",
-        "description": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc",
-        "published": "2026-12-23T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 10,
-        "is_new": false
-      },
-      {
-        "id": "130615cda32d0f05e4f65718939c28b6",
-        "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-        "url": "https://huggingface.co/papers/2612.41291",
-        "description": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request",
-        "published": "2026-12-23T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 230,
-        "is_new": false
-      },
-      {
-        "id": "0311f7ef327f5a380af908df6be04a45",
-        "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-        "url": "https://huggingface.co/papers/2612.40532",
-        "description": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images",
-        "published": "2026-12-23T19:00:00.000Z",
+        "id": "38a2234c62917bc67a918ff9e25faa1a",
+        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+        "url": "https://huggingface.co/papers/2612.37610",
+        "description": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching",
+        "published": "2026-12-22T19:00:00.000Z",
         "source_id": "hf-papers",
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
         "likes": 4,
-        "is_new": false
+        "is_new": true
+      },
+      {
+        "id": "68fc9ed5d93b22464a8c2c6eab5420cb",
+        "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+        "url": "https://huggingface.co/papers/2612.39241",
+        "description": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multi",
+        "published": "2026-12-22T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 11,
+        "is_new": true
+      },
+      {
+        "id": "a8abdae85837876a7bfa08891a5496c0",
+        "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+        "url": "https://huggingface.co/papers/2612.40074",
+        "description": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show tha",
+        "published": "2026-12-22T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 8,
+        "is_new": true
       },
       {
         "id": "62f9fd062188814d61a605bc734da265",
@@ -1489,17 +1502,17 @@
         "is_new": false
       },
       {
-        "id": "7c078404a4ded2022acc1cb04367d8bf",
-        "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
-        "url": "https://huggingface.co/papers/2612.39025",
-        "description": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting informa",
-        "published": "2026-12-22T19:00:00.000Z",
+        "id": "6fe3c495759f97ffdea522d80ae555a6",
+        "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+        "url": "https://huggingface.co/papers/2612.37753",
+        "description": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep p",
+        "published": "2026-12-21T19:00:00.000Z",
         "source_id": "hf-papers",
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 13,
-        "is_new": false
+        "likes": 1,
+        "is_new": true
       },
       {
         "id": "590e6448a3fad7228b60dca408439438",
@@ -1528,30 +1541,30 @@
         "is_new": false
       },
       {
-        "id": "6aab897b347582457eb1e8023e337fe8",
-        "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-        "url": "https://huggingface.co/papers/2612.37946",
-        "description": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as",
-        "published": "2026-12-21T19:00:00.000Z",
+        "id": "61c3bceaad4136234d965420f76c28ff",
+        "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+        "url": "https://huggingface.co/papers/2612.34357",
+        "description": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update ",
+        "published": "2026-12-20T19:00:00.000Z",
         "source_id": "hf-papers",
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 6,
-        "is_new": false
+        "likes": 32,
+        "is_new": true
       },
       {
-        "id": "e99f89a01864fd1f990dab84b024f648",
-        "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
-        "url": "https://huggingface.co/papers/2612.37326",
-        "description": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations",
-        "published": "2026-12-21T19:00:00.000Z",
+        "id": "1d9a0990af26efbc9a3ae41111201406",
+        "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+        "url": "https://huggingface.co/papers/2612.35525",
+        "description": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlene",
+        "published": "2026-12-20T19:00:00.000Z",
         "source_id": "hf-papers",
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 8,
-        "is_new": false
+        "likes": 1,
+        "is_new": true
       },
       {
         "id": "e75c23c5428f91e51a348c89f697a3b4",
@@ -1577,19 +1590,6 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 3,
-        "is_new": false
-      },
-      {
-        "id": "a37c3ef8d3b64b4758a2c5ee6e3e89f0",
-        "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
-        "url": "https://huggingface.co/papers/2612.31909",
-        "description": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a seconda",
-        "published": "2026-12-18T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 9,
         "is_new": false
       }
     ]
