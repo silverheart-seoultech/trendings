@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-28T05:42:26.616528+00:00",
+  "last_updated": "2026-12-28T08:00:26.724293+00:00",
   "total_entries": 70,
-  "new_entries": 11,
+  "new_entries": 2,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -213,7 +213,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9cf3196e7a8fac3b18118b750cf3448d",
@@ -340,7 +340,7 @@
       "source_icon": "🟧",
       "category": "news",
       "points": 3,
-      "comments": 5,
+      "comments": 6,
       "is_new": false
     },
     {
@@ -353,7 +353,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 11,
+      "points": 12,
       "comments": 10,
       "is_new": false
     },
@@ -602,6 +602,19 @@
       "is_new": false
     },
     {
+      "id": "5f99b073f33630702cbe38c2c0a14b4b",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "url": "https://huggingface.co/papers/2612.41334",
+      "description": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepa",
+      "published": "2026-12-23T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 11,
+      "is_new": true
+    },
+    {
       "id": "6e2eb50f9a4f52834770ec38399be5a4",
       "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
       "url": "https://huggingface.co/papers/2612.40423",
@@ -612,7 +625,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0205cae3caf0f71fb2d1118ce518970e",
@@ -625,7 +638,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "fd72d3f74149ea2ca72c404f40bb1e2a",
@@ -637,8 +650,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 1,
-      "is_new": true
+      "likes": 51,
+      "is_new": false
     },
     {
       "id": "97a530c7b3402b1a85ea4a8897d5420b",
@@ -651,7 +664,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "565792544e54f73417fbfdddfca68c3a",
@@ -790,8 +803,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 4,
-      "is_new": true
+      "likes": 19,
+      "is_new": false
     },
     {
       "id": "68fc9ed5d93b22464a8c2c6eab5420cb",
@@ -804,7 +817,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a8abdae85837876a7bfa08891a5496c0",
@@ -817,7 +830,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "62f9fd062188814d61a605bc734da265",
@@ -854,34 +867,21 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 1,
-      "is_new": true
-    },
-    {
-      "id": "590e6448a3fad7228b60dca408439438",
-      "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
-      "url": "https://huggingface.co/papers/2612.37025",
-      "description": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a share",
-      "published": "2026-12-21T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
-      "is_new": false
-    },
-    {
-      "id": "ac05d5fffbdc894aa68ccd5bed8b9f41",
-      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
-      "url": "https://huggingface.co/papers/2612.35130",
-      "description": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.\n  We introduce Met",
-      "published": "2026-12-21T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
       "likes": 3,
       "is_new": false
+    },
+    {
+      "id": "a47c9cb0b18c6a994e914442d094a6d4",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "url": "https://huggingface.co/papers/2612.27098",
+      "description": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevail",
+      "published": "2026-12-20T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 4,
+      "is_new": true
     },
     {
       "id": "61c3bceaad4136234d965420f76c28ff",
@@ -893,8 +893,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 32,
-      "is_new": true
+      "likes": 38,
+      "is_new": false
     },
     {
       "id": "1d9a0990af26efbc9a3ae41111201406",
@@ -906,8 +906,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 1,
-      "is_new": true
+      "likes": 2,
+      "is_new": false
     },
     {
       "id": "e75c23c5428f91e51a348c89f697a3b4",
@@ -1116,7 +1116,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "9cf3196e7a8fac3b18118b750cf3448d",
@@ -1243,7 +1243,7 @@
         "source_icon": "🟧",
         "category": "news",
         "points": 3,
-        "comments": 5,
+        "comments": 6,
         "is_new": false
       },
       {
@@ -1256,7 +1256,7 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 11,
+        "points": 12,
         "comments": 10,
         "is_new": false
       },
@@ -1333,6 +1333,19 @@
     ],
     "research": [
       {
+        "id": "5f99b073f33630702cbe38c2c0a14b4b",
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "url": "https://huggingface.co/papers/2612.41334",
+        "description": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepa",
+        "published": "2026-12-23T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 11,
+        "is_new": true
+      },
+      {
         "id": "6e2eb50f9a4f52834770ec38399be5a4",
         "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
         "url": "https://huggingface.co/papers/2612.40423",
@@ -1343,7 +1356,7 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 0,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "0205cae3caf0f71fb2d1118ce518970e",
@@ -1356,7 +1369,7 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 0,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "fd72d3f74149ea2ca72c404f40bb1e2a",
@@ -1368,8 +1381,8 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 1,
-        "is_new": true
+        "likes": 51,
+        "is_new": false
       },
       {
         "id": "97a530c7b3402b1a85ea4a8897d5420b",
@@ -1382,7 +1395,7 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 6,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "565792544e54f73417fbfdddfca68c3a",
@@ -1459,8 +1472,8 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 4,
-        "is_new": true
+        "likes": 19,
+        "is_new": false
       },
       {
         "id": "68fc9ed5d93b22464a8c2c6eab5420cb",
@@ -1473,7 +1486,7 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 11,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "a8abdae85837876a7bfa08891a5496c0",
@@ -1486,7 +1499,7 @@
         "source_icon": "🤗",
         "category": "research",
         "likes": 8,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "62f9fd062188814d61a605bc734da265",
@@ -1511,34 +1524,21 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 1,
-        "is_new": true
-      },
-      {
-        "id": "590e6448a3fad7228b60dca408439438",
-        "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
-        "url": "https://huggingface.co/papers/2612.37025",
-        "description": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a share",
-        "published": "2026-12-21T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
-        "likes": 1,
-        "is_new": false
-      },
-      {
-        "id": "ac05d5fffbdc894aa68ccd5bed8b9f41",
-        "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
-        "url": "https://huggingface.co/papers/2612.35130",
-        "description": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.\n  We introduce Met",
-        "published": "2026-12-21T19:00:00.000Z",
-        "source_id": "hf-papers",
-        "source_name": "HuggingFace Daily Papers",
-        "source_icon": "🤗",
-        "category": "research",
         "likes": 3,
         "is_new": false
+      },
+      {
+        "id": "a47c9cb0b18c6a994e914442d094a6d4",
+        "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+        "url": "https://huggingface.co/papers/2612.27098",
+        "description": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevail",
+        "published": "2026-12-20T19:00:00.000Z",
+        "source_id": "hf-papers",
+        "source_name": "HuggingFace Daily Papers",
+        "source_icon": "🤗",
+        "category": "research",
+        "likes": 4,
+        "is_new": true
       },
       {
         "id": "61c3bceaad4136234d965420f76c28ff",
@@ -1550,8 +1550,8 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 32,
-        "is_new": true
+        "likes": 38,
+        "is_new": false
       },
       {
         "id": "1d9a0990af26efbc9a3ae41111201406",
@@ -1563,8 +1563,8 @@
         "source_name": "HuggingFace Daily Papers",
         "source_icon": "🤗",
         "category": "research",
-        "likes": 1,
-        "is_new": true
+        "likes": 2,
+        "is_new": false
       },
       {
         "id": "e75c23c5428f91e51a348c89f697a3b4",
