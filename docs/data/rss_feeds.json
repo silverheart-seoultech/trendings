@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-30T07:51:26.430127+00:00",
+  "last_updated": "2026-12-30T13:56:26.924444+00:00",
   "total_entries": 110,
-  "new_entries": 3,
+  "new_entries": 17,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -768,6 +768,18 @@
       "is_new": false
     },
     {
+      "id": "ea7c0c461ea19cc5b9aa5a214fe5633c",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera C",
+      "published": "2026-12-30T06:00:48-05:00",
+      "source_id": "theverge-ai",
+      "source_name": "The Verge AI",
+      "source_icon": "📰",
+      "category": "news",
+      "is_new": true
+    },
+    {
       "id": "51114330",
       "title": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
       "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
@@ -805,8 +817,8 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 3,
-      "comments": 0,
+      "points": 4,
+      "comments": 1,
       "is_new": false
     },
     {
@@ -859,7 +871,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 1,
+      "points": 2,
       "comments": 2,
       "is_new": false
     },
@@ -873,8 +885,8 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 101,
-      "comments": 12,
+      "points": 151,
+      "comments": 39,
       "is_new": false
     },
     {
@@ -956,6 +968,84 @@
       "is_new": false
     },
     {
+      "id": "bed4e282f0e65034a10b2e396db19800",
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "url": "https://huggingface.co/papers/2612.46239",
+      "description": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which ",
+      "published": "2026-12-28T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 9,
+      "is_new": true
+    },
+    {
+      "id": "2b57c5a626ba92294fa00097c8fc67e7",
+      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "url": "https://huggingface.co/papers/2612.46632",
+      "description": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives",
+      "published": "2026-12-28T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 7,
+      "is_new": true
+    },
+    {
+      "id": "8038afb461b80f7b2531d345076b0a6e",
+      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "url": "https://huggingface.co/papers/2612.46990",
+      "description": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate throug",
+      "published": "2026-12-28T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 6,
+      "is_new": true
+    },
+    {
+      "id": "35e17f9cd2255c6043b1491ae6b2def0",
+      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+      "url": "https://huggingface.co/papers/2612.46915",
+      "description": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate ",
+      "published": "2026-12-28T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 3,
+      "is_new": true
+    },
+    {
+      "id": "8dc33c9d844a959375e7d8eeb8761f8a",
+      "title": "Density of positive metric entropy in convex billiards",
+      "url": "https://huggingface.co/papers/2612.45986",
+      "description": "We prove that every smooth convex planar billiard admits arbitrarily small C^infty perturbations with positive metric entropy for Liouville measure. A single perturbation produces disjoint invariant o",
+      "published": "2026-12-28T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
+      "is_new": true
+    },
+    {
+      "id": "e1c76e3c33b42e0147eaa5ffbfed7ba5",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "https://huggingface.co/papers/2612.43893",
+      "description": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful,",
+      "published": "2026-12-28T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 30,
+      "is_new": true
+    },
+    {
       "id": "f0ee59dcfa9689da24c61796015c0bc4",
       "title": "Discovering Efficient Formulas from Code World Models",
       "url": "https://huggingface.co/papers/2612.47064",
@@ -965,7 +1055,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 0,
+      "likes": 1,
       "is_new": true
     },
     {
@@ -978,7 +1068,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 4,
+      "likes": 7,
       "is_new": true
     },
     {
@@ -991,7 +1081,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 6,
+      "likes": 7,
       "is_new": true
     },
     {
@@ -1004,7 +1094,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 17,
+      "likes": 19,
       "is_new": false
     },
     {
@@ -1017,7 +1107,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 11,
+      "likes": 12,
       "is_new": false
     },
     {
@@ -1030,46 +1120,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 1,
-      "is_new": false
-    },
-    {
-      "id": "5c718af581d5ea7a4f6554c54b5322cd",
-      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
-      "url": "https://huggingface.co/papers/2612.46746",
-      "description": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire prece",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 12,
-      "is_new": false
-    },
-    {
-      "id": "f39510af06dc282a8b38f323f5fe6a37",
-      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
-      "url": "https://huggingface.co/papers/2612.32781",
-      "description": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-le",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 8,
-      "is_new": false
-    },
-    {
-      "id": "0b8f06eeb55148e1f55ac1ac70388ff4",
-      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
-      "url": "https://huggingface.co/papers/2612.46070",
-      "description": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 6,
+      "likes": 3,
       "is_new": false
     },
     {
@@ -1087,6 +1138,18 @@
       "is_new": false
     },
     {
+      "id": "2801703e3292f843a1392dca93c467a4",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support",
+      "published": "2026-12-28T14:59:20-05:00",
+      "source_id": "theverge-ai",
+      "source_name": "The Verge AI",
+      "source_icon": "📰",
+      "category": "news",
+      "is_new": true
+    },
+    {
       "id": "51086381",
       "title": "Show HN: Charter – open-source AI agents builder, alternative to Dify",
       "url": "https://charterhq.io/",
@@ -1096,7 +1159,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 3,
+      "points": 5,
       "comments": 0,
       "is_new": false
     },
@@ -1134,7 +1197,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 6,
+      "likes": 8,
       "is_new": false
     },
     {
@@ -1147,46 +1210,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 59,
-      "is_new": false
-    },
-    {
-      "id": "0f29a974f6c4096f3a942fbd9e12ed1a",
-      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
-      "url": "https://huggingface.co/papers/2612.45443",
-      "description": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative mul",
-      "published": "2026-12-27T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 29,
-      "is_new": false
-    },
-    {
-      "id": "3ced8aab59fa7c2239a819deb9c76575",
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "url": "https://huggingface.co/papers/2612.45409",
-      "description": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have ",
-      "published": "2026-12-27T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 53,
-      "is_new": false
-    },
-    {
-      "id": "ea892a6d826bc0c07d685ace7683b5b1",
-      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-      "url": "https://huggingface.co/papers/2612.45348",
-      "description": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creatin",
-      "published": "2026-12-27T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 21,
+      "likes": 76,
       "is_new": false
     },
     {
@@ -1270,34 +1294,6 @@
       "source_icon": "🟧",
       "category": "news",
       "points": 3,
-      "comments": 0,
-      "is_new": false
-    },
-    {
-      "id": "51070240",
-      "title": "Show HN: UnitySvc – A marketplace for services too small for a subscription",
-      "url": "https://unitysvc.com/",
-      "description": "",
-      "published": "2026-12-27T04:12:56Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 2,
-      "comments": 2,
-      "is_new": false
-    },
-    {
-      "id": "51068497",
-      "title": "Show HN: StartScreen – share your vibe coded games",
-      "url": "https://startscreen.gg/",
-      "description": "",
-      "published": "2026-12-27T00:07:48Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 5,
       "comments": 0,
       "is_new": false
     }
@@ -1545,6 +1541,18 @@
         "is_new": false
       },
       {
+        "id": "ea7c0c461ea19cc5b9aa5a214fe5633c",
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera C",
+        "published": "2026-12-30T06:00:48-05:00",
+        "source_id": "theverge-ai",
+        "source_name": "The Verge AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": true
+      },
+      {
         "id": "51114330",
         "title": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
         "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
@@ -1582,8 +1590,8 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 3,
-        "comments": 0,
+        "points": 4,
+        "comments": 1,
         "is_new": false
       },
       {
@@ -1636,7 +1644,7 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 1,
+        "points": 2,
         "comments": 2,
         "is_new": false
       },
@@ -1650,8 +1658,8 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 101,
-        "comments": 12,
+        "points": 151,
+        "comments": 39,
         "is_new": false
       },
       {
@@ -1666,18 +1674,6 @@
         "category": "news",
         "points": 1,
         "comments": 0,
-        "is_new": false
-      },
-      {
-        "id": "697e847d4b68634912a1ee26a3d9dcd2",
-        "title": "A guide to Congress’ big plans for Big Tech",
-        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-        "description": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messagi",
-        "published": "2026-12-29T09:17:59-05:00",
-        "source_id": "theverge-ai",
-        "source_name": "The Verge AI",
-        "source_icon": "📰",
-        "category": "news",
         "is_new": false
       }
     ],
