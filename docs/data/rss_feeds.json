@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-31T14:10:34.513767+00:00",
+  "last_updated": "2026-12-31T18:39:39.355075+00:00",
   "total_entries": 110,
-  "new_entries": 21,
+  "new_entries": 6,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -84,18 +84,6 @@
       "is_new": false
     },
     {
-      "id": "e50e1488e889f82b4ebc7b1c8fe6e047",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e",
-      "published": "Wed, 23 Dec 2026 18:51:10 +0000",
-      "source_id": "techcrunch-ai",
-      "source_name": "TechCrunch AI",
-      "source_icon": "📰",
-      "category": "news",
-      "is_new": false
-    },
-    {
       "id": "4e4637d2358624c13ecebb1470f0871d",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -142,6 +130,18 @@
       "source_icon": "📰",
       "category": "news",
       "is_new": false
+    },
+    {
+      "id": "cc29d2aa4a161d6ed166cd77f8e82428",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "source_id": "techcrunch-ai",
+      "source_name": "TechCrunch AI",
+      "source_icon": "📰",
+      "category": "news",
+      "is_new": true
     },
     {
       "id": "8e51e15781e1c64bad18893f33c74d07",
@@ -768,6 +768,20 @@
       "is_new": false
     },
     {
+      "id": "51135075",
+      "title": "What changed since Monday? Snapshots for files, processes and ports",
+      "url": "https://news.ycombinator.com/item?id=51135075",
+      "description": "",
+      "published": "2026-12-31T16:33:34Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 1,
+      "comments": 0,
+      "is_new": true
+    },
+    {
       "id": "51128500",
       "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
       "url": "https://realdetector.ai/agents",
@@ -819,7 +833,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 3,
+      "points": 19,
       "comments": 0,
       "is_new": false
     },
@@ -902,6 +916,32 @@
       "is_new": false
     },
     {
+      "id": "e1317d7bcf74e168fa510366f026d5ff",
+      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+      "url": "https://huggingface.co/papers/2612.47693",
+      "description": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becom",
+      "published": "2026-12-29T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
+      "is_new": true
+    },
+    {
+      "id": "891376b558e4f838d7ba6e08db2ab6fd",
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "url": "https://huggingface.co/papers/2612.49042",
+      "description": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, us",
+      "published": "2026-12-29T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
+      "is_new": true
+    },
+    {
       "id": "830560baeabbce1c5e0596886fe65455",
       "title": "Image Generation Is Not Pixel Reconstruction",
       "url": "https://huggingface.co/papers/2612.49053",
@@ -912,7 +952,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b3ae6ce7446a79c65d310615f57708fe",
@@ -924,8 +964,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 3,
-      "is_new": true
+      "likes": 4,
+      "is_new": false
     },
     {
       "id": "550f50ed5cbfb4f4909080413a266923",
@@ -938,7 +978,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0b82099ee7693a2d9e1113db83d57638",
@@ -951,7 +991,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "440d467074e5aea948a4a8de950e2bdd",
@@ -963,47 +1003,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 21,
-      "is_new": true
-    },
-    {
-      "id": "6e7bc9f2d190c814e44867900713b71e",
-      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
-      "url": "https://huggingface.co/papers/2612.48633",
-      "description": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 38,
-      "is_new": true
-    },
-    {
-      "id": "6d523294101d61beeb5610b183b6eb68",
-      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
-      "url": "https://huggingface.co/papers/2612.48898",
-      "description": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from eit",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 7,
-      "is_new": true
-    },
-    {
-      "id": "0eb442efe946a1b2bc43a7e5ea471748",
-      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-      "url": "https://huggingface.co/papers/2612.48821",
-      "description": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that lea",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 47,
-      "is_new": true
+      "likes": 23,
+      "is_new": false
     },
     {
       "id": "1b859f3aee46c4770484779d773aebde",
@@ -1055,8 +1056,8 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 195,
-      "comments": 54,
+      "points": 199,
+      "comments": 55,
       "is_new": false
     },
     {
@@ -1147,8 +1148,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 1,
-      "is_new": true
+      "likes": 2,
+      "is_new": false
     },
     {
       "id": "d0cf1c65d103d1aa3e1d8e3b557e3723",
@@ -1161,7 +1162,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "fbfb4d083c4d275444496dfec93a4112",
@@ -1173,21 +1174,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 8,
-      "is_new": true
-    },
-    {
-      "id": "7e6f9be308e83d9353f9f828e8276936",
-      "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images",
-      "url": "https://huggingface.co/papers/2612.46857",
-      "description": "AI-generated images can exhibit faint, non-periodic luminance blotches across large flat skies. Replacing the sky through a hard mask can leave adjacent sky pixels under different processing rules, cr",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
-      "is_new": true
+      "likes": 9,
+      "is_new": false
     },
     {
       "id": "51092200",
@@ -1239,6 +1227,19 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
+      "is_new": false
+    },
+    {
+      "id": "844ada7d83b353459a4b6133c3e0037f",
+      "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+      "url": "https://huggingface.co/papers/2612.44631",
+      "description": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a mes",
+      "published": "2026-12-27T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
       "is_new": true
     },
     {
@@ -1251,8 +1252,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 1,
-      "is_new": true
+      "likes": 3,
+      "is_new": false
     },
     {
       "id": "53540c9758c7ebd15e5c12b764283e54",
@@ -1265,7 +1266,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c3e78c54cd525bafe7afbf7b084214fa",
@@ -1278,7 +1279,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51075714",
@@ -1334,18 +1335,6 @@
         "is_new": false
       },
       {
-        "id": "e50e1488e889f82b4ebc7b1c8fe6e047",
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e",
-        "published": "Wed, 23 Dec 2026 18:51:10 +0000",
-        "source_id": "techcrunch-ai",
-        "source_name": "TechCrunch AI",
-        "source_icon": "📰",
-        "category": "news",
-        "is_new": false
-      },
-      {
         "id": "4e4637d2358624c13ecebb1470f0871d",
         "title": "We dug, we pestered, we published: our favorite scoops of 2026",
         "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -1392,6 +1381,18 @@
         "source_icon": "📰",
         "category": "news",
         "is_new": false
+      },
+      {
+        "id": "cc29d2aa4a161d6ed166cd77f8e82428",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": true
       },
       {
         "id": "f723da147028b85f166761ca07a7c584",
@@ -1538,6 +1539,20 @@
         "is_new": false
       },
       {
+        "id": "51135075",
+        "title": "What changed since Monday? Snapshots for files, processes and ports",
+        "url": "https://news.ycombinator.com/item?id=51135075",
+        "description": "",
+        "published": "2026-12-31T16:33:34Z",
+        "source_id": "hn-ai",
+        "source_name": "Hacker News AI",
+        "source_icon": "🟧",
+        "category": "news",
+        "points": 1,
+        "comments": 0,
+        "is_new": true
+      },
+      {
         "id": "51128500",
         "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
         "url": "https://realdetector.ai/agents",
@@ -1589,7 +1604,7 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 3,
+        "points": 19,
         "comments": 0,
         "is_new": false
       },
@@ -1655,20 +1670,6 @@
         "category": "news",
         "points": 1,
         "comments": 0,
-        "is_new": false
-      },
-      {
-        "id": "51108296",
-        "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-        "url": "https://github.com/Ixway-Labs/ixway",
-        "description": "",
-        "published": "2026-12-29T19:07:27Z",
-        "source_id": "hn-ai",
-        "source_name": "Hacker News AI",
-        "source_icon": "🟧",
-        "category": "news",
-        "points": 6,
-        "comments": 1,
         "is_new": false
       }
     ],
