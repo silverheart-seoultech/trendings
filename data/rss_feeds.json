@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-31T10:40:52.250841+00:00",
+  "last_updated": "2026-12-31T14:10:34.513767+00:00",
   "total_entries": 110,
-  "new_entries": 20,
+  "new_entries": 21,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -777,7 +777,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 1,
+      "points": 3,
       "comments": 0,
       "is_new": false
     },
@@ -897,9 +897,22 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 4,
+      "points": 6,
       "comments": 1,
       "is_new": false
+    },
+    {
+      "id": "830560baeabbce1c5e0596886fe65455",
+      "title": "Image Generation Is Not Pixel Reconstruction",
+      "url": "https://huggingface.co/papers/2612.49053",
+      "description": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of t",
+      "published": "2026-12-29T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 2,
+      "is_new": true
     },
     {
       "id": "b3ae6ce7446a79c65d310615f57708fe",
@@ -911,7 +924,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 2,
+      "likes": 3,
       "is_new": true
     },
     {
@@ -937,7 +950,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 0,
+      "likes": 1,
       "is_new": true
     },
     {
@@ -950,7 +963,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 15,
+      "likes": 21,
       "is_new": true
     },
     {
@@ -963,7 +976,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 31,
+      "likes": 38,
       "is_new": true
     },
     {
@@ -976,7 +989,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 6,
+      "likes": 7,
       "is_new": true
     },
     {
@@ -989,33 +1002,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 24,
-      "is_new": true
-    },
-    {
-      "id": "4f014d4b1c8e6228104e8e5ff0e86796",
-      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
-      "url": "https://huggingface.co/papers/2612.48799",
-      "description": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 7,
-      "is_new": true
-    },
-    {
-      "id": "bdaff56cd7cc9b76199991f09b760606",
-      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
-      "url": "https://huggingface.co/papers/2612.47616",
-      "description": "Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. S",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 18,
+      "likes": 47,
       "is_new": true
     },
     {
@@ -1054,7 +1041,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 3,
+      "points": 4,
       "comments": 2,
       "is_new": false
     },
@@ -1068,7 +1055,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 191,
+      "points": 195,
       "comments": 54,
       "is_new": false
     },
@@ -1151,6 +1138,19 @@
       "is_new": false
     },
     {
+      "id": "0e4128ff10fd934058c0dc1a6ee60853",
+      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "url": "https://huggingface.co/papers/2612.46643",
+      "description": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to ma",
+      "published": "2026-12-28T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
       "id": "d0cf1c65d103d1aa3e1d8e3b557e3723",
       "title": "Weight-Space Programming as Compilation",
       "url": "https://huggingface.co/papers/2612.46094",
@@ -1173,7 +1173,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 3,
+      "likes": 8,
       "is_new": true
     },
     {
@@ -1186,33 +1186,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 0,
-      "is_new": true
-    },
-    {
-      "id": "ff72f15e210bac4eb592b7a601701cdb",
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "url": "https://huggingface.co/papers/2612.47164",
-      "description": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Ast",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 95,
-      "is_new": true
-    },
-    {
-      "id": "b43b43a6dad1a7a17127b145d6390cc2",
-      "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
-      "url": "https://huggingface.co/papers/2612.46912",
-      "description": "Reference-to-video (R2V) generation renders user-specified subjects faithfully, but only within a short clip whose reference set is fixed before generation begins. In practice, however, subjects often",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 9,
+      "likes": 1,
       "is_new": true
     },
     {
@@ -1251,21 +1225,21 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 5,
+      "points": 7,
       "comments": 0,
       "is_new": false
     },
     {
-      "id": "bb69dc8111a6c08e65b3c3e91dc20e52",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on S",
-      "published": "2026-12-28T10:13:10-05:00",
+      "id": "9b43c2f9ab7a2b9c407a5cae969ed0fb",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intend",
+      "published": "2026-12-28T10:41:27-05:00",
       "source_id": "theverge-ai",
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": false
+      "is_new": true
     },
     {
       "id": "8acfb48202402085a409ee4883985d05",
@@ -1277,7 +1251,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 0,
+      "likes": 1,
       "is_new": true
     },
     {
@@ -1290,8 +1264,35 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 5,
+      "likes": 6,
       "is_new": true
+    },
+    {
+      "id": "c3e78c54cd525bafe7afbf7b084214fa",
+      "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+      "url": "https://huggingface.co/papers/2612.44926",
+      "description": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial groun",
+      "published": "2026-12-27T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
+      "id": "51075714",
+      "title": "Show HN: Free your agent out of its sandbox CTF",
+      "url": "https://escape.tenetsecurity.ai/",
+      "description": "",
+      "published": "2026-12-27T16:51:07Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 1,
+      "comments": 6,
+      "is_new": false
     }
   ],
   "by_category": {
@@ -1546,7 +1547,7 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 1,
+        "points": 3,
         "comments": 0,
         "is_new": false
       },
@@ -1666,7 +1667,7 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 4,
+        "points": 6,
         "comments": 1,
         "is_new": false
       }
