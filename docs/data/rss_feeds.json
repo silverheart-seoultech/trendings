@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-30T23:26:58.499033+00:00",
+  "last_updated": "2026-12-31T02:35:01.807151+00:00",
   "total_entries": 110,
-  "new_entries": 9,
+  "new_entries": 4,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -57,7 +57,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1113fa956d8089b79ac5d30ed21678d4",
@@ -779,7 +779,7 @@
       "category": "news",
       "points": 2,
       "comments": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51121084",
@@ -793,7 +793,7 @@
       "category": "news",
       "points": 1,
       "comments": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51119028",
@@ -807,7 +807,7 @@
       "category": "news",
       "points": 2,
       "comments": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c07af37e6d260b69e43ef9aac2cd7be7",
@@ -831,7 +831,7 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ea7c0c461ea19cc5b9aa5a214fe5633c",
@@ -937,8 +937,8 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 189,
-      "comments": 49,
+      "points": 190,
+      "comments": 51,
       "is_new": false
     },
     {
@@ -1020,6 +1020,19 @@
       "is_new": false
     },
     {
+      "id": "cab9f328bc3a49bf932b5de258d34917",
+      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+      "url": "https://huggingface.co/papers/2612.46914",
+      "description": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real reco",
+      "published": "2026-12-28T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
       "id": "bed4e282f0e65034a10b2e396db19800",
       "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
       "url": "https://huggingface.co/papers/2612.46239",
@@ -1029,7 +1042,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 9,
+      "likes": 10,
       "is_new": false
     },
     {
@@ -1042,7 +1055,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 8,
+      "likes": 11,
       "is_new": false
     },
     {
@@ -1094,7 +1107,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 32,
+      "likes": 36,
       "is_new": false
     },
     {
@@ -1121,45 +1134,6 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 7,
-      "is_new": false
-    },
-    {
-      "id": "6e11fbe7fd66bf95a6f1514736d48bee",
-      "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
-      "url": "https://huggingface.co/papers/2612.46997",
-      "description": "Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360^",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 8,
-      "is_new": false
-    },
-    {
-      "id": "7fd0e974facb3fc9bbb3390e4b21ba43",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "url": "https://huggingface.co/papers/2612.47147",
-      "description": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 20,
-      "is_new": false
-    },
-    {
-      "id": "413ddcfbe9330a197a4c8c434faaa8a3",
-      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-      "url": "https://huggingface.co/papers/2612.45943",
-      "description": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory arch",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 14,
       "is_new": false
     },
     {
@@ -1224,8 +1198,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 3,
-      "is_new": true
+      "likes": 4,
+      "is_new": false
     },
     {
       "id": "1764396c702f4b2301d50d2ccd8d46d7",
@@ -1238,7 +1212,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51075714",
@@ -1283,6 +1257,20 @@
       "is_new": false
     },
     {
+      "id": "51072284",
+      "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
+      "url": "https://news.ycombinator.com/item?id=51072284",
+      "description": "",
+      "published": "2026-12-27T10:05:26Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 14,
+      "comments": 10,
+      "is_new": true
+    },
+    {
       "id": "51072020",
       "title": "AI Coding Agent for Building Ambitious Software with No Limits",
       "url": "https://joinandika.com",
@@ -1294,6 +1282,20 @@
       "category": "news",
       "points": 1,
       "comments": 2,
+      "is_new": false
+    },
+    {
+      "id": "51070732",
+      "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+      "url": "https://github.com/rockpunkgod/coevon",
+      "description": "",
+      "published": "2026-12-27T05:34:50Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 3,
+      "comments": 0,
       "is_new": false
     }
   ],
@@ -1309,7 +1311,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "1113fa956d8089b79ac5d30ed21678d4",
@@ -1551,7 +1553,7 @@
         "category": "news",
         "points": 2,
         "comments": 1,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "51121084",
@@ -1565,7 +1567,7 @@
         "category": "news",
         "points": 1,
         "comments": 0,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "51119028",
@@ -1579,7 +1581,7 @@
         "category": "news",
         "points": 2,
         "comments": 0,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "c07af37e6d260b69e43ef9aac2cd7be7",
@@ -1603,7 +1605,7 @@
         "source_name": "The Verge AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "ea7c0c461ea19cc5b9aa5a214fe5633c",
