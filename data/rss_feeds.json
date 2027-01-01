@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-01T08:08:53.300734+00:00",
+  "last_updated": "2027-01-01T16:36:33.173522+00:00",
   "total_entries": 110,
-  "new_entries": 1,
+  "new_entries": 13,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -777,7 +777,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 1,
+      "points": 2,
       "comments": 0,
       "is_new": true
     },
@@ -796,34 +796,6 @@
       "is_new": false
     },
     {
-      "id": "51143019",
-      "title": "Ask HN: Are AI agents living among us?",
-      "url": "https://news.ycombinator.com/item?id=51143019",
-      "description": "",
-      "published": "2027-01-01T04:49:43Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 1,
-      "comments": 0,
-      "is_new": false
-    },
-    {
-      "id": "51141363",
-      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-      "description": "",
-      "published": "2027-01-01T01:24:45Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 16,
-      "comments": 0,
-      "is_new": false
-    },
-    {
       "id": "9b43c2f9ab7a2b9c407a5cae969ed0fb",
       "title": "2026’s biggest power play",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
@@ -836,20 +808,6 @@
       "is_new": false
     },
     {
-      "id": "51135075",
-      "title": "What changed since Monday? Snapshots for files, processes and ports",
-      "url": "https://news.ycombinator.com/item?id=51135075",
-      "description": "",
-      "published": "2026-12-31T16:33:34Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 1,
-      "comments": 0,
-      "is_new": false
-    },
-    {
       "id": "51128500",
       "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
       "url": "https://realdetector.ai/agents",
@@ -859,23 +817,35 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 3,
+      "points": 5,
       "comments": 0,
       "is_new": false
     },
     {
-      "id": "51123076",
-      "title": "Scammers have AI agents. So should you",
-      "url": "https://wonderstand.ai/tools/guard",
-      "description": "",
-      "published": "2026-12-30T19:31:30Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 2,
-      "comments": 1,
-      "is_new": false
+      "id": "b537d1a849760719327df5ee33fc0657",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "description": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two p",
+      "published": "2026-12-30T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 19,
+      "is_new": true
+    },
+    {
+      "id": "de2a0aa4e641ca6fe409d3f5f2f5c422",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "url": "https://huggingface.co/papers/2612.50249",
+      "description": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct",
+      "published": "2026-12-30T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 2,
+      "is_new": true
     },
     {
       "id": "0fe535cb562b04387de27ad2d9d573e7",
@@ -887,7 +857,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 23,
+      "likes": 25,
       "is_new": false
     },
     {
@@ -914,7 +884,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 51,
+      "points": 53,
       "comments": 2,
       "is_new": false
     },
@@ -992,9 +962,61 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 6,
+      "points": 7,
       "comments": 1,
       "is_new": false
+    },
+    {
+      "id": "f9e002e0ff42165fdf1828e4b680b4a3",
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "url": "https://huggingface.co/papers/2612.49350",
+      "description": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which e",
+      "published": "2026-12-29T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
+      "id": "1861adecbd1404db80e37b6242d3cbbf",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://huggingface.co/papers/2612.49429",
+      "description": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. Th",
+      "published": "2026-12-29T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
+      "id": "54f4fde8f4cb1a1daf308c452c1eadb5",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "url": "https://huggingface.co/papers/2612.47860",
+      "description": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jo",
+      "published": "2026-12-29T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 2,
+      "is_new": true
+    },
+    {
+      "id": "c5faeadfe641b60f61c19ec13f1b0114",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "description": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribu",
+      "published": "2026-12-29T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 2,
+      "is_new": true
     },
     {
       "id": "25c3ca55a7667667b237c96e9bd52205",
@@ -1006,7 +1028,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 10,
+      "likes": 12,
       "is_new": false
     },
     {
@@ -1019,7 +1041,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 6,
+      "likes": 8,
       "is_new": false
     },
     {
@@ -1032,7 +1054,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 5,
+      "likes": 6,
       "is_new": false
     },
     {
@@ -1045,7 +1067,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 4,
+      "likes": 5,
       "is_new": false
     },
     {
@@ -1075,32 +1097,6 @@
       "is_new": false
     },
     {
-      "id": "830560baeabbce1c5e0596886fe65455",
-      "title": "Image Generation Is Not Pixel Reconstruction",
-      "url": "https://huggingface.co/papers/2612.49053",
-      "description": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of t",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 2,
-      "is_new": false
-    },
-    {
-      "id": "b3ae6ce7446a79c65d310615f57708fe",
-      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-      "url": "https://huggingface.co/papers/2612.47699",
-      "description": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretr",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 4,
-      "is_new": false
-    },
-    {
       "id": "1b859f3aee46c4770484779d773aebde",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -1127,20 +1123,6 @@
       "is_new": false
     },
     {
-      "id": "51104060",
-      "title": "Show HN: NyoCoder – Agentic AI for Visual Studio 2005-2026 (Windows XP+)",
-      "url": "https://github.com/randomNinja64/NyoCoder",
-      "description": "",
-      "published": "2026-12-29T14:20:05Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 4,
-      "comments": 2,
-      "is_new": false
-    },
-    {
       "id": "51102137",
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "url": "https://github.com/colombo-77/trapman",
@@ -1151,7 +1133,7 @@
       "source_icon": "🟧",
       "category": "news",
       "points": 202,
-      "comments": 60,
+      "comments": 61,
       "is_new": false
     },
     {
@@ -1193,18 +1175,6 @@
       "is_new": false
     },
     {
-      "id": "3e7fe3994f51b64b912761d9e956c8be",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature a",
-      "published": "2026-12-29T06:11:29-05:00",
-      "source_id": "theverge-ai",
-      "source_name": "The Verge AI",
-      "source_icon": "📰",
-      "category": "news",
-      "is_new": false
-    },
-    {
       "id": "51095705",
       "title": "Tell HN: I Am Energised",
       "url": "https://news.ycombinator.com/item?id=51095705",
@@ -1233,6 +1203,19 @@
       "is_new": false
     },
     {
+      "id": "f1db5f2476e51da4536c5ec8157438d7",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "description": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these source",
+      "published": "2026-12-28T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 2,
+      "is_new": true
+    },
+    {
       "id": "3a74a68f1b2d35ae49242093fff348e9",
       "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
       "url": "https://huggingface.co/papers/2612.44359",
@@ -1242,7 +1225,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 11,
+      "likes": 20,
       "is_new": false
     },
     {
@@ -1256,19 +1239,6 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 0,
-      "is_new": false
-    },
-    {
-      "id": "0e4128ff10fd934058c0dc1a6ee60853",
-      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-      "url": "https://huggingface.co/papers/2612.46643",
-      "description": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to ma",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 2,
       "is_new": false
     },
     {
@@ -1295,6 +1265,34 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
+      "is_new": false
+    },
+    {
+      "id": "51086381",
+      "title": "Show HN: Charter – open-source AI agents builder, alternative to Dify",
+      "url": "https://charterhq.io/",
+      "description": "",
+      "published": "2026-12-28T12:20:41Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 9,
+      "comments": 0,
+      "is_new": false
+    },
+    {
+      "id": "51075714",
+      "title": "Show HN: Free your agent out of its sandbox CTF",
+      "url": "https://escape.tenetsecurity.ai/",
+      "description": "",
+      "published": "2026-12-27T16:51:07Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 1,
+      "comments": 6,
       "is_new": false
     }
   ],
@@ -1550,7 +1548,7 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 1,
+        "points": 2,
         "comments": 0,
         "is_new": true
       },
@@ -1569,34 +1567,6 @@
         "is_new": false
       },
       {
-        "id": "51143019",
-        "title": "Ask HN: Are AI agents living among us?",
-        "url": "https://news.ycombinator.com/item?id=51143019",
-        "description": "",
-        "published": "2027-01-01T04:49:43Z",
-        "source_id": "hn-ai",
-        "source_name": "Hacker News AI",
-        "source_icon": "🟧",
-        "category": "news",
-        "points": 1,
-        "comments": 0,
-        "is_new": false
-      },
-      {
-        "id": "51141363",
-        "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-        "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-        "description": "",
-        "published": "2027-01-01T01:24:45Z",
-        "source_id": "hn-ai",
-        "source_name": "Hacker News AI",
-        "source_icon": "🟧",
-        "category": "news",
-        "points": 16,
-        "comments": 0,
-        "is_new": false
-      },
-      {
         "id": "9b43c2f9ab7a2b9c407a5cae969ed0fb",
         "title": "2026’s biggest power play",
         "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
@@ -1609,20 +1579,6 @@
         "is_new": false
       },
       {
-        "id": "51135075",
-        "title": "What changed since Monday? Snapshots for files, processes and ports",
-        "url": "https://news.ycombinator.com/item?id=51135075",
-        "description": "",
-        "published": "2026-12-31T16:33:34Z",
-        "source_id": "hn-ai",
-        "source_name": "Hacker News AI",
-        "source_icon": "🟧",
-        "category": "news",
-        "points": 1,
-        "comments": 0,
-        "is_new": false
-      },
-      {
         "id": "51128500",
         "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
         "url": "https://realdetector.ai/agents",
@@ -1632,22 +1588,8 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 3,
+        "points": 5,
         "comments": 0,
-        "is_new": false
-      },
-      {
-        "id": "51123076",
-        "title": "Scammers have AI agents. So should you",
-        "url": "https://wonderstand.ai/tools/guard",
-        "description": "",
-        "published": "2026-12-30T19:31:30Z",
-        "source_id": "hn-ai",
-        "source_name": "Hacker News AI",
-        "source_icon": "🟧",
-        "category": "news",
-        "points": 2,
-        "comments": 1,
         "is_new": false
       },
       {
@@ -1674,8 +1616,58 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 51,
+        "points": 53,
         "comments": 2,
+        "is_new": false
+      },
+      {
+        "id": "c07af37e6d260b69e43ef9aac2cd7be7",
+        "title": "Claude’s office suite is a logical step toward workplace slopification",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "description": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongs",
+        "published": "2026-12-30T11:07:27-05:00",
+        "source_id": "theverge-ai",
+        "source_name": "The Verge AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": false
+      },
+      {
+        "id": "faf6d908292ab3e389def097edcf9ca6",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Finan",
+        "published": "2026-12-30T09:28:47-05:00",
+        "source_id": "theverge-ai",
+        "source_name": "The Verge AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": false
+      },
+      {
+        "id": "ea7c0c461ea19cc5b9aa5a214fe5633c",
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera C",
+        "published": "2026-12-30T06:00:48-05:00",
+        "source_id": "theverge-ai",
+        "source_name": "The Verge AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": false
+      },
+      {
+        "id": "51114330",
+        "title": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
+        "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
+        "description": "",
+        "published": "2026-12-30T04:22:57Z",
+        "source_id": "hn-ai",
+        "source_name": "Hacker News AI",
+        "source_icon": "🟧",
+        "category": "news",
+        "points": 3,
+        "comments": 0,
         "is_new": false
       }
     ],
