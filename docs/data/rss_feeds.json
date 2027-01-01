@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-01T19:39:32.792694+00:00",
+  "last_updated": "2027-01-01T22:41:11.956985+00:00",
   "total_entries": 110,
-  "new_entries": 16,
+  "new_entries": 7,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -285,7 +285,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c11275159aa2114a3b2dc6084c5bf1ea",
@@ -777,9 +777,9 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 1,
-      "comments": 0,
-      "is_new": true
+      "points": 5,
+      "comments": 2,
+      "is_new": false
     },
     {
       "id": "51150064",
@@ -791,8 +791,20 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 4,
+      "points": 5,
       "comments": 7,
+      "is_new": false
+    },
+    {
+      "id": "2d96de29792ee5487e775275cce85480",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a da",
+      "published": "2027-01-01T16:55:18-05:00",
+      "source_id": "theverge-ai",
+      "source_name": "The Verge AI",
+      "source_icon": "📰",
+      "category": "news",
       "is_new": true
     },
     {
@@ -805,7 +817,7 @@
       "source_name": "The Verge AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51143602",
@@ -819,7 +831,7 @@
       "category": "news",
       "points": 2,
       "comments": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51143365",
@@ -834,6 +846,20 @@
       "points": 1,
       "comments": 1,
       "is_new": false
+    },
+    {
+      "id": "51141363",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "description": "",
+      "published": "2027-01-01T01:24:45Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 17,
+      "comments": 0,
+      "is_new": true
     },
     {
       "id": "9b43c2f9ab7a2b9c407a5cae969ed0fb",
@@ -862,6 +888,19 @@
       "is_new": false
     },
     {
+      "id": "70ffa349490d5cb38f9c6ac210a27955",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "description": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes onl",
+      "published": "2026-12-30T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 9,
+      "is_new": true
+    },
+    {
       "id": "8f048a14bd5c1377f3cc84e897095cb6",
       "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
       "url": "https://huggingface.co/papers/2612.51060",
@@ -872,7 +911,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b537d1a849760719327df5ee33fc0657",
@@ -885,7 +924,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 20,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "de2a0aa4e641ca6fe409d3f5f2f5c422",
@@ -898,7 +937,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0fe535cb562b04387de27ad2d9d573e7",
@@ -910,7 +949,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 26,
+      "likes": 33,
       "is_new": false
     },
     {
@@ -939,18 +978,6 @@
       "category": "news",
       "points": 53,
       "comments": 2,
-      "is_new": false
-    },
-    {
-      "id": "c07af37e6d260b69e43ef9aac2cd7be7",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "description": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongs",
-      "published": "2026-12-30T11:07:27-05:00",
-      "source_id": "theverge-ai",
-      "source_name": "The Verge AI",
-      "source_icon": "📰",
-      "category": "news",
       "is_new": false
     },
     {
@@ -1020,6 +1047,32 @@
       "is_new": false
     },
     {
+      "id": "46220576c208a82aacf90243038f9782",
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "url": "https://huggingface.co/papers/2612.48018",
+      "description": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and",
+      "published": "2026-12-29T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 0,
+      "is_new": true
+    },
+    {
+      "id": "76e53d2636151dcb741f9ea93ef2f49a",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "description": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail close",
+      "published": "2026-12-29T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
       "id": "f9e002e0ff42165fdf1828e4b680b4a3",
       "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
       "url": "https://huggingface.co/papers/2612.49350",
@@ -1030,7 +1083,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1861adecbd1404db80e37b6242d3cbbf",
@@ -1042,8 +1095,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 1,
-      "is_new": true
+      "likes": 2,
+      "is_new": false
     },
     {
       "id": "54f4fde8f4cb1a1daf308c452c1eadb5",
@@ -1055,8 +1108,8 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 2,
-      "is_new": true
+      "likes": 3,
+      "is_new": false
     },
     {
       "id": "c5faeadfe641b60f61c19ec13f1b0114",
@@ -1069,7 +1122,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "25c3ca55a7667667b237c96e9bd52205",
@@ -1081,7 +1134,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 12,
+      "likes": 13,
       "is_new": false
     },
     {
@@ -1094,7 +1147,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 8,
+      "likes": 9,
       "is_new": false
     },
     {
@@ -1107,46 +1160,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 8,
-      "is_new": false
-    },
-    {
-      "id": "8d418cf83b6cab4683072928d961972b",
-      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-      "url": "https://huggingface.co/papers/2612.48191",
-      "description": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory sea",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 5,
-      "is_new": false
-    },
-    {
-      "id": "e1317d7bcf74e168fa510366f026d5ff",
-      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-      "url": "https://huggingface.co/papers/2612.47693",
-      "description": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becom",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 0,
-      "is_new": false
-    },
-    {
-      "id": "891376b558e4f838d7ba6e08db2ab6fd",
-      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "url": "https://huggingface.co/papers/2612.49042",
-      "description": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, us",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
+      "likes": 9,
       "is_new": false
     },
     {
@@ -1185,7 +1199,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 203,
+      "points": 204,
       "comments": 62,
       "is_new": false
     },
@@ -1254,7 +1268,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 3,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3a74a68f1b2d35ae49242093fff348e9",
@@ -1266,7 +1280,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 21,
+      "likes": 22,
       "is_new": false
     },
     {
@@ -1280,20 +1294,6 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 0,
-      "is_new": false
-    },
-    {
-      "id": "51092200",
-      "title": "Show HN: An HTTP back end with no app code in the request path",
-      "url": "https://rhttp.vercel.app/",
-      "description": "",
-      "published": "2026-12-28T18:46:56Z",
-      "source_id": "hn-ai",
-      "source_name": "Hacker News AI",
-      "source_icon": "🟧",
-      "category": "news",
-      "points": 1,
-      "comments": 0,
       "is_new": false
     }
   ],
@@ -1537,7 +1537,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "51150818",
@@ -1549,9 +1549,9 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 1,
-        "comments": 0,
-        "is_new": true
+        "points": 5,
+        "comments": 2,
+        "is_new": false
       },
       {
         "id": "51150064",
@@ -1563,8 +1563,20 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 4,
+        "points": 5,
         "comments": 7,
+        "is_new": false
+      },
+      {
+        "id": "2d96de29792ee5487e775275cce85480",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a da",
+        "published": "2027-01-01T16:55:18-05:00",
+        "source_id": "theverge-ai",
+        "source_name": "The Verge AI",
+        "source_icon": "📰",
+        "category": "news",
         "is_new": true
       },
       {
@@ -1577,7 +1589,7 @@
         "source_name": "The Verge AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "51143602",
@@ -1591,7 +1603,7 @@
         "category": "news",
         "points": 2,
         "comments": 0,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "51143365",
@@ -1606,6 +1618,20 @@
         "points": 1,
         "comments": 1,
         "is_new": false
+      },
+      {
+        "id": "51141363",
+        "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+        "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+        "description": "",
+        "published": "2027-01-01T01:24:45Z",
+        "source_id": "hn-ai",
+        "source_name": "Hacker News AI",
+        "source_icon": "🟧",
+        "category": "news",
+        "points": 17,
+        "comments": 0,
+        "is_new": true
       },
       {
         "id": "9b43c2f9ab7a2b9c407a5cae969ed0fb",
@@ -1645,32 +1671,6 @@
         "category": "news",
         "points": 1,
         "comments": 0,
-        "is_new": false
-      },
-      {
-        "id": "51119028",
-        "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-        "url": "https://github.com/pgmesa/raxis",
-        "description": "",
-        "published": "2026-12-30T14:05:21Z",
-        "source_id": "hn-ai",
-        "source_name": "Hacker News AI",
-        "source_icon": "🟧",
-        "category": "news",
-        "points": 53,
-        "comments": 2,
-        "is_new": false
-      },
-      {
-        "id": "c07af37e6d260b69e43ef9aac2cd7be7",
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-        "description": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongs",
-        "published": "2026-12-30T11:07:27-05:00",
-        "source_id": "theverge-ai",
-        "source_name": "The Verge AI",
-        "source_icon": "📰",
-        "category": "news",
         "is_new": false
       }
     ],
