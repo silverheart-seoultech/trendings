@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-31T23:19:49.640347+00:00",
+  "last_updated": "2027-01-01T00:24:27.227509+00:00",
   "total_entries": 110,
-  "new_entries": 7,
+  "new_entries": 2,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -129,7 +129,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "cc29d2aa4a161d6ed166cd77f8e82428",
@@ -141,7 +141,7 @@
       "source_name": "TechCrunch AI",
       "source_icon": "📰",
       "category": "news",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8e51e15781e1c64bad18893f33c74d07",
@@ -768,6 +768,18 @@
       "is_new": false
     },
     {
+      "id": "9b43c2f9ab7a2b9c407a5cae969ed0fb",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intend",
+      "published": "2026-12-31T17:50:12-05:00",
+      "source_id": "theverge-ai",
+      "source_name": "The Verge AI",
+      "source_icon": "📰",
+      "category": "news",
+      "is_new": false
+    },
+    {
       "id": "51135075",
       "title": "What changed since Monday? Snapshots for files, processes and ports",
       "url": "https://news.ycombinator.com/item?id=51135075",
@@ -779,7 +791,7 @@
       "category": "news",
       "points": 1,
       "comments": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51128500",
@@ -833,7 +845,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 45,
+      "points": 47,
       "comments": 2,
       "is_new": false
     },
@@ -926,7 +938,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "891376b558e4f838d7ba6e08db2ab6fd",
@@ -939,7 +951,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "830560baeabbce1c5e0596886fe65455",
@@ -994,19 +1006,6 @@
       "is_new": false
     },
     {
-      "id": "440d467074e5aea948a4a8de950e2bdd",
-      "title": "R-DiT: Recursive Diffusion Transformers",
-      "url": "https://huggingface.co/papers/2612.48479",
-      "description": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 23,
-      "is_new": false
-    },
-    {
       "id": "1b859f3aee46c4770484779d773aebde",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -1056,7 +1055,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 200,
+      "points": 201,
       "comments": 60,
       "is_new": false
     },
@@ -1218,18 +1217,6 @@
       "is_new": false
     },
     {
-      "id": "9b43c2f9ab7a2b9c407a5cae969ed0fb",
-      "title": "2026’s biggest power play",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intend",
-      "published": "2026-12-28T10:41:27-05:00",
-      "source_id": "theverge-ai",
-      "source_name": "The Verge AI",
-      "source_icon": "📰",
-      "category": "news",
-      "is_new": false
-    },
-    {
       "id": "844ada7d83b353459a4b6133c3e0037f",
       "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
       "url": "https://huggingface.co/papers/2612.44631",
@@ -1240,7 +1227,7 @@
       "source_icon": "🤗",
       "category": "research",
       "likes": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8acfb48202402085a409ee4883985d05",
@@ -1269,19 +1256,6 @@
       "is_new": false
     },
     {
-      "id": "c3e78c54cd525bafe7afbf7b084214fa",
-      "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
-      "url": "https://huggingface.co/papers/2612.44926",
-      "description": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial groun",
-      "published": "2026-12-27T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 1,
-      "is_new": false
-    },
-    {
       "id": "51075714",
       "title": "Show HN: Free your agent out of its sandbox CTF",
       "url": "https://escape.tenetsecurity.ai/",
@@ -1293,6 +1267,34 @@
       "category": "news",
       "points": 1,
       "comments": 6,
+      "is_new": false
+    },
+    {
+      "id": "51073954",
+      "title": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "description": "",
+      "published": "2026-12-27T14:08:15Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 61,
+      "comments": 71,
+      "is_new": false
+    },
+    {
+      "id": "51073523",
+      "title": "Ask HN: How do you decide what not to build?",
+      "url": "https://news.ycombinator.com/item?id=51073523",
+      "description": "",
+      "published": "2026-12-27T13:19:27Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 3,
+      "comments": 8,
       "is_new": false
     }
   ],
@@ -1380,7 +1382,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "cc29d2aa4a161d6ed166cd77f8e82428",
@@ -1392,7 +1394,7 @@
         "source_name": "TechCrunch AI",
         "source_icon": "📰",
         "category": "news",
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "f723da147028b85f166761ca07a7c584",
@@ -1539,6 +1541,18 @@
         "is_new": false
       },
       {
+        "id": "9b43c2f9ab7a2b9c407a5cae969ed0fb",
+        "title": "2026’s biggest power play",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intend",
+        "published": "2026-12-31T17:50:12-05:00",
+        "source_id": "theverge-ai",
+        "source_name": "The Verge AI",
+        "source_icon": "📰",
+        "category": "news",
+        "is_new": false
+      },
+      {
         "id": "51135075",
         "title": "What changed since Monday? Snapshots for files, processes and ports",
         "url": "https://news.ycombinator.com/item?id=51135075",
@@ -1550,7 +1564,7 @@
         "category": "news",
         "points": 1,
         "comments": 0,
-        "is_new": true
+        "is_new": false
       },
       {
         "id": "51128500",
@@ -1604,7 +1618,7 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 45,
+        "points": 47,
         "comments": 2,
         "is_new": false
       },
@@ -1655,20 +1669,6 @@
         "source_icon": "🟧",
         "category": "news",
         "points": 3,
-        "comments": 0,
-        "is_new": false
-      },
-      {
-        "id": "51110567",
-        "title": "To Serve Man: It's a Cookbook",
-        "url": "https://news.ycombinator.com/item?id=51110567",
-        "description": "",
-        "published": "2026-12-29T21:43:30Z",
-        "source_id": "hn-ai",
-        "source_name": "Hacker News AI",
-        "source_icon": "🟧",
-        "category": "news",
-        "points": 1,
         "comments": 0,
         "is_new": false
       }
