@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-01T22:41:11.956985+00:00",
+  "last_updated": "2027-01-02T03:23:47.645272+00:00",
   "total_entries": 110,
-  "new_entries": 7,
+  "new_entries": 9,
   "sources": [
     {
       "id": "arxiv-ai",
@@ -791,7 +791,7 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 5,
+      "points": 6,
       "comments": 7,
       "is_new": false
     },
@@ -897,7 +897,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 9,
+      "likes": 27,
       "is_new": true
     },
     {
@@ -923,7 +923,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 20,
+      "likes": 22,
       "is_new": false
     },
     {
@@ -949,7 +949,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 33,
+      "likes": 36,
       "is_new": false
     },
     {
@@ -1047,6 +1047,19 @@
       "is_new": false
     },
     {
+      "id": "6741eeffb531b39fc8bead12685b112e",
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "url": "https://huggingface.co/papers/2612.49288",
+      "description": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging p",
+      "published": "2026-12-29T19:00:00.000Z",
+      "source_id": "hf-papers",
+      "source_name": "HuggingFace Daily Papers",
+      "source_icon": "🤗",
+      "category": "research",
+      "likes": 1,
+      "is_new": true
+    },
+    {
       "id": "46220576c208a82aacf90243038f9782",
       "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
       "url": "https://huggingface.co/papers/2612.48018",
@@ -1056,7 +1069,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 0,
+      "likes": 1,
       "is_new": true
     },
     {
@@ -1069,7 +1082,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 1,
+      "likes": 7,
       "is_new": true
     },
     {
@@ -1108,7 +1121,7 @@
       "source_name": "HuggingFace Daily Papers",
       "source_icon": "🤗",
       "category": "research",
-      "likes": 3,
+      "likes": 4,
       "is_new": false
     },
     {
@@ -1142,19 +1155,6 @@
       "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
       "url": "https://huggingface.co/papers/2612.49296",
       "description": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent model",
-      "published": "2026-12-29T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 9,
-      "is_new": false
-    },
-    {
-      "id": "28a7f4fbdd6631f97a5e590753bb4b98",
-      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
-      "url": "https://huggingface.co/papers/2612.48314",
-      "description": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generati",
       "published": "2026-12-29T19:00:00.000Z",
       "source_id": "hf-papers",
       "source_name": "HuggingFace Daily Papers",
@@ -1199,8 +1199,8 @@
       "source_name": "Hacker News AI",
       "source_icon": "🟧",
       "category": "news",
-      "points": 204,
-      "comments": 62,
+      "points": 205,
+      "comments": 63,
       "is_new": false
     },
     {
@@ -1284,16 +1284,17 @@
       "is_new": false
     },
     {
-      "id": "038ebf8561a684166cf9131d90a76c07",
-      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
-      "url": "https://huggingface.co/papers/2612.45789",
-      "description": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. P",
-      "published": "2026-12-28T19:00:00.000Z",
-      "source_id": "hf-papers",
-      "source_name": "HuggingFace Daily Papers",
-      "source_icon": "🤗",
-      "category": "research",
-      "likes": 0,
+      "id": "51092200",
+      "title": "Show HN: An HTTP back end with no app code in the request path",
+      "url": "https://rhttp.vercel.app/",
+      "description": "",
+      "published": "2026-12-28T18:46:56Z",
+      "source_id": "hn-ai",
+      "source_name": "Hacker News AI",
+      "source_icon": "🟧",
+      "category": "news",
+      "points": 1,
+      "comments": 0,
       "is_new": false
     }
   ],
@@ -1563,7 +1564,7 @@
         "source_name": "Hacker News AI",
         "source_icon": "🟧",
         "category": "news",
-        "points": 5,
+        "points": 6,
         "comments": 7,
         "is_new": false
       },
